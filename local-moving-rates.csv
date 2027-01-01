@@ -1,0 +1,12 @@
+item,price_type,from_usd,note
+2 movers + truck,hourly,140,Minimum 2 hours
+3 movers + truck,hourly,180,Minimum 2 hours
+4 movers + truck,hourly,220,Minimum 2 hours
+Each additional mover,hourly add-on,40,
+First 3 and last 3 days of the month,hourly add-on,20,Peak days
+Studio,starting total,299,"2 movers, 2-3 hours"
+1 bedroom,starting total,399,"2 movers, 3-4 hours"
+2 bedroom,starting total,599,"3 movers, 4-6 hours"
+3 bedroom,starting total,799,"3-4 movers, 5-8 hours"
+"House, 4+ bedrooms",starting total,1200,"4 movers, 8+ hours"
+Piano,starting total,450,Plus travel time fee

@@ -1,0 +1,21 @@
+measure,value,unit,sample_size,source,url,license
+"Median interstate price paid, studio",3456,USD,65,"Haulest Moving Index 2026, data as of 29 Dec 2026",https://haulest.com/data/moving-index-2026,CC BY 4.0
+"Median interstate price paid, 1 bedroom",2900,USD,309,"Haulest Moving Index 2026, data as of 29 Dec 2026",https://haulest.com/data/moving-index-2026,CC BY 4.0
+"Median interstate price paid, 2 bedroom",4150,USD,1370,"Haulest Moving Index 2026, data as of 29 Dec 2026",https://haulest.com/data/moving-index-2026,CC BY 4.0
+"Median interstate price paid, 3 bedroom",5488,USD,702,"Haulest Moving Index 2026, data as of 29 Dec 2026",https://haulest.com/data/moving-index-2026,CC BY 4.0
+"Median interstate price paid, 4 bedroom",6580,USD,311,"Haulest Moving Index 2026, data as of 29 Dec 2026",https://haulest.com/data/moving-index-2026,CC BY 4.0
+"Median same-state price paid, studio",1400,USD,19,"Haulest Moving Index 2026, data as of 29 Dec 2026",https://haulest.com/data/moving-index-2026,CC BY 4.0
+"Median same-state price paid, 1 bedroom",1000,USD,128,"Haulest Moving Index 2026, data as of 29 Dec 2026",https://haulest.com/data/moving-index-2026,CC BY 4.0
+"Median same-state price paid, 2 bedroom",1958,USD,241,"Haulest Moving Index 2026, data as of 29 Dec 2026",https://haulest.com/data/moving-index-2026,CC BY 4.0
+"Median same-state price paid, 3 bedroom",2200,USD,163,"Haulest Moving Index 2026, data as of 29 Dec 2026",https://haulest.com/data/moving-index-2026,CC BY 4.0
+"Median same-state price paid, 4 bedroom",2500,USD,61,"Haulest Moving Index 2026, data as of 29 Dec 2026",https://haulest.com/data/moving-index-2026,CC BY 4.0
+"Median price paid, Illinois to Florida, all sizes",5000,USD,25,"Haulest Moving Index 2026, data as of 29 Dec 2026",https://haulest.com/data/moving-index-2026,CC BY 4.0
+"Median price paid, Florida to Illinois, all sizes",3955,USD,33,"Haulest Moving Index 2026, data as of 29 Dec 2026",https://haulest.com/data/moving-index-2026,CC BY 4.0
+Reviews describing a bill above the quote,4.8,percent,3698,"Haulest Moving Index 2026, data as of 29 Dec 2026",https://haulest.com/data/moving-index-2026,CC BY 4.0
+Reviews mentioning damage,21.1,percent,3698,"Haulest Moving Index 2026, data as of 29 Dec 2026",https://haulest.com/data/moving-index-2026,CC BY 4.0
+Quotes requested 0-7 days before the move,28,percent,16926,"MoveAdvisor.com moving trends, Jan-Dec 2026",https://moveadvisor.com/moving-trends,CC BY 4.0
+Quotes requested 8-14 days before the move,17,percent,16926,"MoveAdvisor.com moving trends, Jan-Dec 2026",https://moveadvisor.com/moving-trends,CC BY 4.0
+Quotes requested 15-30 days before the move,33,percent,16926,"MoveAdvisor.com moving trends, Jan-Dec 2026",https://moveadvisor.com/moving-trends,CC BY 4.0
+Quotes requested 31-60 days before the move,16,percent,16926,"MoveAdvisor.com moving trends, Jan-Dec 2026",https://moveadvisor.com/moving-trends,CC BY 4.0
+Quotes requested 61-180 days before the move,6.6,percent,16926,"MoveAdvisor.com moving trends, Jan-Dec 2026",https://moveadvisor.com/moving-trends,CC BY 4.0
+Moves planned between the 28th and the 3rd,32.7,percent,16926,"MoveAdvisor.com moving trends, Jan-Dec 2026",https://moveadvisor.com/moving-trends,CC BY 4.0

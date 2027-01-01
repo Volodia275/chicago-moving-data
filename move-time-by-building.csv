@@ -1,0 +1,16 @@
+home_size,move,crew,typical_hours,from_usd
+1 bedroom,Ground floor or house → ground floor,2 movers,3–4,399
+1 bedroom,2nd–3rd floor walk-up → walk-up,2 movers,3–4.5,399
+1 bedroom,4th floor+ walk-up,2 movers,3.5–5,460
+1 bedroom,"High-rise → high-rise (COI, elevator)",2 movers,3.5–5,460
+1 bedroom,Chicago → nearby suburb,2 movers,3.5–5.5,460
+2 bedroom,Ground floor or house → ground floor,3 movers,4–6,599
+2 bedroom,2nd–3rd floor walk-up → walk-up,3 movers,4–6.5,599
+2 bedroom,4th floor+ walk-up or long courtyard,3 movers,4.5–7,680
+2 bedroom,"High-rise → high-rise (COI, elevator)",3 movers,4.5–7,680
+2 bedroom,Chicago → suburbs,3 movers,4.5–7.5,680
+3 bedroom,3BR apartment or house → ground-level home,3 movers,5–8,799
+3 bedroom,3BR top-floor walk-up (three-flat),3–4 movers,5.5–8.5,880
+3 bedroom,"3BR high-rise condo (COI, elevator)",3–4 movers,5.5–9,880
+3 bedroom,Chicago → suburbs,3–4 movers,5.5–9.5,880
+3 bedroom,"Large house, full basement & garage",4 movers,8+,1200

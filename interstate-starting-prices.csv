@@ -1,0 +1,49 @@
+state,abbr,main_city,miles_from_chicago,typical_transit,studio_from_usd,one_bedroom_from_usd,two_bedroom_from_usd,three_bedroom_from_usd
+Alabama,AL,Birmingham,660,2 days,1250,1400,1700,2100
+Arizona,AZ,Phoenix,1750,3–4 days,2450,2700,3050,3500
+Arkansas,AR,Little Rock,660,2 days,1250,1400,1700,2100
+California,CA,Los Angeles,2000,4–6 days,3100,3400,3950,4650
+Colorado,CO,Denver,1000,3–4 days,2000,2250,2700,3200
+Connecticut,CT,Hartford,880,2–3 days,1650,1900,2250,2700
+Delaware,DE,Wilmington,760,2–3 days,1650,1900,2250,2700
+Florida,FL,Orlando and Tampa,1200,3–4 days,2450,2750,3250,3800
+Georgia,GA,Atlanta,715,2–3 days,1650,1900,2250,2700
+Idaho,ID,Boise,1700,3–5 days,2400,2650,3050,3550
+Indiana,IN,Indianapolis,180,1–2 days,700,850,1050,1300
+Iowa,IA,Des Moines,330,1–2 days,700,850,1050,1300
+Kansas,KS,Kansas City area,510,2 days,1250,1400,1700,2100
+Kentucky,KY,Louisville,300,1–2 days,700,850,1050,1300
+Louisiana,LA,New Orleans,925,2–3 days,1650,1900,2250,2700
+Maine,ME,Portland,1100,3–4 days,2000,2250,2700,3200
+Maryland,MD,Baltimore,700,2–3 days,1650,1900,2250,2700
+Massachusetts,MA,Boston,980,3–4 days,2000,2250,2700,3200
+Michigan,MI,Detroit,280,1–2 days,700,850,1050,1300
+Minnesota,MN,Minneapolis–St. Paul,410,2 days,1250,1400,1700,2100
+Mississippi,MS,Jackson,750,2–3 days,1650,1900,2250,2700
+Missouri,MO,St. Louis,300,1–2 days,700,850,1050,1300
+Montana,MT,Billings and Bozeman,1240,3–4 days,2000,2250,2700,3200
+Nebraska,NE,Omaha,470,2 days,1250,1400,1700,2100
+Nevada,NV,Las Vegas,1750,3–5 days,2400,2650,3050,3550
+New Hampshire,NH,Manchester,1000,3–4 days,2000,2250,2700,3200
+New Jersey,NJ,Newark and North Jersey,790,2–3 days,1650,1900,2250,2700
+New Mexico,NM,Albuquerque,1330,3–5 days,2400,2650,3050,3550
+New York,NY,New York City,790,About 2 days,2200,2450,2900,3400
+North Carolina,NC,Charlotte,760,2–3 days,1650,1900,2250,2700
+North Dakota,ND,Fargo,640,2 days,1250,1400,1700,2100
+Ohio,OH,Columbus,355,1–2 days,700,850,1050,1300
+Oklahoma,OK,Oklahoma City,800,2–3 days,1650,1900,2250,2700
+Oregon,OR,Portland,2120,4–7 days,2900,3250,3800,4450
+Pennsylvania,PA,Philadelphia,760,2–3 days,1650,1900,2250,2700
+Rhode Island,RI,Providence,980,3–4 days,2000,2250,2700,3200
+South Carolina,SC,Charleston,920,2–3 days,1650,1900,2250,2700
+South Dakota,SD,Sioux Falls,570,2 days,1250,1400,1700,2100
+Tennessee,TN,Nashville,470,2 days,1250,1400,1700,2100
+Texas,TX,Dallas–Fort Worth,1100,2–3 days,1950,2150,2550,3050
+Utah,UT,Salt Lake City,1400,3–5 days,2400,2650,3050,3550
+Vermont,VT,Burlington,890,2–3 days,1650,1900,2250,2700
+Virginia,VA,Richmond and Northern Virginia,800,2–3 days,1650,1900,2250,2700
+Washington,WA,Seattle,2060,4–7 days,2900,3250,3800,4450
+"Washington, DC",DC,Washington,700,2–3 days,1650,1900,2250,2700
+West Virginia,WV,Charleston,520,2 days,1250,1400,1700,2100
+Wisconsin,WI,Milwaukee,90,1–2 days,700,850,1050,1300
+Wyoming,WY,Cheyenne,970,2–3 days,1650,1900,2250,2700

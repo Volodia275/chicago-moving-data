@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "Chicago Moving Data"
+type: dataset
+authors:
+  - name: "RELIX Moving"
+    website: "https://relixmoving.us"
+url: "https://relixmoving.us/chicago-moving-data"
+license: CC-BY-4.0
+date-released: "2026-12-31"

@@ -1,0 +1,49 @@
+destination,main_city,miles_one_way,driving_hours_estimate,truck_fuel_gallons_estimate,relix_two_bedroom_from_usd
+Alabama,Birmingham,660,12,70,1700
+Arizona,Phoenix,1750,32,180,3050
+Arkansas,Little Rock,660,12,70,1700
+California,Los Angeles,2000,36,200,3950
+Colorado,Denver,1000,18,100,2700
+Connecticut,Hartford,880,16,90,2250
+Delaware,Wilmington,760,14,80,2250
+Florida,Orlando and Tampa,1200,22,120,3250
+Georgia,Atlanta,715,13,70,2250
+Idaho,Boise,1700,31,170,3050
+Indiana,Indianapolis,180,3,20,1050
+Iowa,Des Moines,330,6,30,1050
+Kansas,Kansas City area,510,9,50,1700
+Kentucky,Louisville,300,5,30,1050
+Louisiana,New Orleans,925,17,90,2250
+Maine,Portland,1100,20,110,2700
+Maryland,Baltimore,700,13,70,2250
+Massachusetts,Boston,980,18,100,2700
+Michigan,Detroit,280,5,30,1050
+Minnesota,Minneapolis–St. Paul,410,7,40,1700
+Mississippi,Jackson,750,14,80,2250
+Missouri,St. Louis,300,5,30,1050
+Montana,Billings and Bozeman,1240,23,120,2700
+Nebraska,Omaha,470,9,50,1700
+Nevada,Las Vegas,1750,32,180,3050
+New Hampshire,Manchester,1000,18,100,2700
+New Jersey,Newark and North Jersey,790,14,80,2250
+New Mexico,Albuquerque,1330,24,130,3050
+New York,New York City,790,14,80,2900
+North Carolina,Charlotte,760,14,80,2250
+North Dakota,Fargo,640,12,60,1700
+Ohio,Columbus,355,6,40,1050
+Oklahoma,Oklahoma City,800,15,80,2250
+Oregon,Portland,2120,39,210,3800
+Pennsylvania,Philadelphia,760,14,80,2250
+Rhode Island,Providence,980,18,100,2700
+South Carolina,Charleston,920,17,90,2250
+South Dakota,Sioux Falls,570,10,60,1700
+Tennessee,Nashville,470,9,50,1700
+Texas,Dallas–Fort Worth,1100,20,110,2550
+Utah,Salt Lake City,1400,25,140,3050
+Vermont,Burlington,890,16,90,2250
+Virginia,Richmond and Northern Virginia,800,15,80,2250
+Washington,Seattle,2060,37,210,3800
+"Washington, DC",Washington,700,13,70,2250
+West Virginia,Charleston,520,9,50,1700
+Wisconsin,Milwaukee,90,2,10,1050
+Wyoming,Cheyenne,970,18,100,2250

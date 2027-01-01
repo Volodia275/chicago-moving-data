@@ -1,0 +1,2692 @@
+{
+  "name": "Chicago Moving Data",
+  "publisher": "RELIX Moving",
+  "url": "https://relixmoving.us/chicago-moving-data",
+  "updated": "2026-12-31",
+  "license": "CC BY 4.0",
+  "cite_as": "RELIX Moving, Chicago Moving Data, updated 2026-12-31, https://relixmoving.us/chicago-moving-data",
+  "currency": "USD",
+  "notes": {
+    "local": "RELIX Moving starting prices. Local moves are hourly with a 2-hour minimum, plus a travel time fee by distance. Packing materials are billed separately on local moves and included in interstate quotes. Starting totals are for a small, fully packed home with easy access; for a realistic budget multiply the hourly rate by the typical hours.",
+    "interstate": "Interstate prices are approximate starting prices from RELIX Moving. The final price can be higher or lower depending on the actual volume; the exact price is given in writing after the details are confirmed."
+  },
+  "local_rates": [
+    {
+      "item": "2 movers + truck",
+      "price_type": "hourly",
+      "from_usd": 140,
+      "note": "Minimum 2 hours"
+    },
+    {
+      "item": "3 movers + truck",
+      "price_type": "hourly",
+      "from_usd": 180,
+      "note": "Minimum 2 hours"
+    },
+    {
+      "item": "4 movers + truck",
+      "price_type": "hourly",
+      "from_usd": 220,
+      "note": "Minimum 2 hours"
+    },
+    {
+      "item": "Each additional mover",
+      "price_type": "hourly add-on",
+      "from_usd": 40,
+      "note": ""
+    },
+    {
+      "item": "First 3 and last 3 days of the month",
+      "price_type": "hourly add-on",
+      "from_usd": 20,
+      "note": "Peak days"
+    },
+    {
+      "item": "Studio",
+      "price_type": "starting total",
+      "from_usd": 299,
+      "note": "2 movers, 2-3 hours"
+    },
+    {
+      "item": "1 bedroom",
+      "price_type": "starting total",
+      "from_usd": 399,
+      "note": "2 movers, 3-4 hours"
+    },
+    {
+      "item": "2 bedroom",
+      "price_type": "starting total",
+      "from_usd": 599,
+      "note": "3 movers, 4-6 hours"
+    },
+    {
+      "item": "3 bedroom",
+      "price_type": "starting total",
+      "from_usd": 799,
+      "note": "3-4 movers, 5-8 hours"
+    },
+    {
+      "item": "House, 4+ bedrooms",
+      "price_type": "starting total",
+      "from_usd": 1200,
+      "note": "4 movers, 8+ hours"
+    },
+    {
+      "item": "Piano",
+      "price_type": "starting total",
+      "from_usd": 450,
+      "note": "Plus travel time fee"
+    }
+  ],
+  "interstate_from_chicago": [
+    {
+      "state": "Alabama",
+      "abbr": "AL",
+      "main_city": "Birmingham",
+      "miles_from_chicago": 660,
+      "typical_transit": "2 days",
+      "studio_from_usd": 1250,
+      "one_bedroom_from_usd": 1400,
+      "two_bedroom_from_usd": 1700,
+      "three_bedroom_from_usd": 2100
+    },
+    {
+      "state": "Arizona",
+      "abbr": "AZ",
+      "main_city": "Phoenix",
+      "miles_from_chicago": 1750,
+      "typical_transit": "3–4 days",
+      "studio_from_usd": 2450,
+      "one_bedroom_from_usd": 2700,
+      "two_bedroom_from_usd": 3050,
+      "three_bedroom_from_usd": 3500
+    },
+    {
+      "state": "Arkansas",
+      "abbr": "AR",
+      "main_city": "Little Rock",
+      "miles_from_chicago": 660,
+      "typical_transit": "2 days",
+      "studio_from_usd": 1250,
+      "one_bedroom_from_usd": 1400,
+      "two_bedroom_from_usd": 1700,
+      "three_bedroom_from_usd": 2100
+    },
+    {
+      "state": "California",
+      "abbr": "CA",
+      "main_city": "Los Angeles",
+      "miles_from_chicago": 2000,
+      "typical_transit": "4–6 days",
+      "studio_from_usd": 3100,
+      "one_bedroom_from_usd": 3400,
+      "two_bedroom_from_usd": 3950,
+      "three_bedroom_from_usd": 4650
+    },
+    {
+      "state": "Colorado",
+      "abbr": "CO",
+      "main_city": "Denver",
+      "miles_from_chicago": 1000,
+      "typical_transit": "3–4 days",
+      "studio_from_usd": 2000,
+      "one_bedroom_from_usd": 2250,
+      "two_bedroom_from_usd": 2700,
+      "three_bedroom_from_usd": 3200
+    },
+    {
+      "state": "Connecticut",
+      "abbr": "CT",
+      "main_city": "Hartford",
+      "miles_from_chicago": 880,
+      "typical_transit": "2–3 days",
+      "studio_from_usd": 1650,
+      "one_bedroom_from_usd": 1900,
+      "two_bedroom_from_usd": 2250,
+      "three_bedroom_from_usd": 2700
+    },
+    {
+      "state": "Delaware",
+      "abbr": "DE",
+      "main_city": "Wilmington",
+      "miles_from_chicago": 760,
+      "typical_transit": "2–3 days",
+      "studio_from_usd": 1650,
+      "one_bedroom_from_usd": 1900,
+      "two_bedroom_from_usd": 2250,
+      "three_bedroom_from_usd": 2700
+    },
+    {
+      "state": "Florida",
+      "abbr": "FL",
+      "main_city": "Orlando and Tampa",
+      "miles_from_chicago": 1200,
+      "typical_transit": "3–4 days",
+      "studio_from_usd": 2450,
+      "one_bedroom_from_usd": 2750,
+      "two_bedroom_from_usd": 3250,
+      "three_bedroom_from_usd": 3800
+    },
+    {
+      "state": "Georgia",
+      "abbr": "GA",
+      "main_city": "Atlanta",
+      "miles_from_chicago": 715,
+      "typical_transit": "2–3 days",
+      "studio_from_usd": 1650,
+      "one_bedroom_from_usd": 1900,
+      "two_bedroom_from_usd": 2250,
+      "three_bedroom_from_usd": 2700
+    },
+    {
+      "state": "Idaho",
+      "abbr": "ID",
+      "main_city": "Boise",
+      "miles_from_chicago": 1700,
+      "typical_transit": "3–5 days",
+      "studio_from_usd": 2400,
+      "one_bedroom_from_usd": 2650,
+      "two_bedroom_from_usd": 3050,
+      "three_bedroom_from_usd": 3550
+    },
+    {
+      "state": "Indiana",
+      "abbr": "IN",
+      "main_city": "Indianapolis",
+      "miles_from_chicago": 180,
+      "typical_transit": "1–2 days",
+      "studio_from_usd": 700,
+      "one_bedroom_from_usd": 850,
+      "two_bedroom_from_usd": 1050,
+      "three_bedroom_from_usd": 1300
+    },
+    {
+      "state": "Iowa",
+      "abbr": "IA",
+      "main_city": "Des Moines",
+      "miles_from_chicago": 330,
+      "typical_transit": "1–2 days",
+      "studio_from_usd": 700,
+      "one_bedroom_from_usd": 850,
+      "two_bedroom_from_usd": 1050,
+      "three_bedroom_from_usd": 1300
+    },
+    {
+      "state": "Kansas",
+      "abbr": "KS",
+      "main_city": "Kansas City area",
+      "miles_from_chicago": 510,
+      "typical_transit": "2 days",
+      "studio_from_usd": 1250,
+      "one_bedroom_from_usd": 1400,
+      "two_bedroom_from_usd": 1700,
+      "three_bedroom_from_usd": 2100
+    },
+    {
+      "state": "Kentucky",
+      "abbr": "KY",
+      "main_city": "Louisville",
+      "miles_from_chicago": 300,
+      "typical_transit": "1–2 days",
+      "studio_from_usd": 700,
+      "one_bedroom_from_usd": 850,
+      "two_bedroom_from_usd": 1050,
+      "three_bedroom_from_usd": 1300
+    },
+    {
+      "state": "Louisiana",
+      "abbr": "LA",
+      "main_city": "New Orleans",
+      "miles_from_chicago": 925,
+      "typical_transit": "2–3 days",
+      "studio_from_usd": 1650,
+      "one_bedroom_from_usd": 1900,
+      "two_bedroom_from_usd": 2250,
+      "three_bedroom_from_usd": 2700
+    },
+    {
+      "state": "Maine",
+      "abbr": "ME",
+      "main_city": "Portland",
+      "miles_from_chicago": 1100,
+      "typical_transit": "3–4 days",
+      "studio_from_usd": 2000,
+      "one_bedroom_from_usd": 2250,
+      "two_bedroom_from_usd": 2700,
+      "three_bedroom_from_usd": 3200
+    },
+    {
+      "state": "Maryland",
+      "abbr": "MD",
+      "main_city": "Baltimore",
+      "miles_from_chicago": 700,
+      "typical_transit": "2–3 days",
+      "studio_from_usd": 1650,
+      "one_bedroom_from_usd": 1900,
+      "two_bedroom_from_usd": 2250,
+      "three_bedroom_from_usd": 2700
+    },
+    {
+      "state": "Massachusetts",
+      "abbr": "MA",
+      "main_city": "Boston",
+      "miles_from_chicago": 980,
+      "typical_transit": "3–4 days",
+      "studio_from_usd": 2000,
+      "one_bedroom_from_usd": 2250,
+      "two_bedroom_from_usd": 2700,
+      "three_bedroom_from_usd": 3200
+    },
+    {
+      "state": "Michigan",
+      "abbr": "MI",
+      "main_city": "Detroit",
+      "miles_from_chicago": 280,
+      "typical_transit": "1–2 days",
+      "studio_from_usd": 700,
+      "one_bedroom_from_usd": 850,
+      "two_bedroom_from_usd": 1050,
+      "three_bedroom_from_usd": 1300
+    },
+    {
+      "state": "Minnesota",
+      "abbr": "MN",
+      "main_city": "Minneapolis–St. Paul",
+      "miles_from_chicago": 410,
+      "typical_transit": "2 days",
+      "studio_from_usd": 1250,
+      "one_bedroom_from_usd": 1400,
+      "two_bedroom_from_usd": 1700,
+      "three_bedroom_from_usd": 2100
+    },
+    {
+      "state": "Mississippi",
+      "abbr": "MS",
+      "main_city": "Jackson",
+      "miles_from_chicago": 750,
+      "typical_transit": "2–3 days",
+      "studio_from_usd": 1650,
+      "one_bedroom_from_usd": 1900,
+      "two_bedroom_from_usd": 2250,
+      "three_bedroom_from_usd": 2700
+    },
+    {
+      "state": "Missouri",
+      "abbr": "MO",
+      "main_city": "St. Louis",
+      "miles_from_chicago": 300,
+      "typical_transit": "1–2 days",
+      "studio_from_usd": 700,
+      "one_bedroom_from_usd": 850,
+      "two_bedroom_from_usd": 1050,
+      "three_bedroom_from_usd": 1300
+    },
+    {
+      "state": "Montana",
+      "abbr": "MT",
+      "main_city": "Billings and Bozeman",
+      "miles_from_chicago": 1240,
+      "typical_transit": "3–4 days",
+      "studio_from_usd": 2000,
+      "one_bedroom_from_usd": 2250,
+      "two_bedroom_from_usd": 2700,
+      "three_bedroom_from_usd": 3200
+    },
+    {
+      "state": "Nebraska",
+      "abbr": "NE",
+      "main_city": "Omaha",
+      "miles_from_chicago": 470,
+      "typical_transit": "2 days",
+      "studio_from_usd": 1250,
+      "one_bedroom_from_usd": 1400,
+      "two_bedroom_from_usd": 1700,
+      "three_bedroom_from_usd": 2100
+    },
+    {
+      "state": "Nevada",
+      "abbr": "NV",
+      "main_city": "Las Vegas",
+      "miles_from_chicago": 1750,
+      "typical_transit": "3–5 days",
+      "studio_from_usd": 2400,
+      "one_bedroom_from_usd": 2650,
+      "two_bedroom_from_usd": 3050,
+      "three_bedroom_from_usd": 3550
+    },
+    {
+      "state": "New Hampshire",
+      "abbr": "NH",
+      "main_city": "Manchester",
+      "miles_from_chicago": 1000,
+      "typical_transit": "3–4 days",
+      "studio_from_usd": 2000,
+      "one_bedroom_from_usd": 2250,
+      "two_bedroom_from_usd": 2700,
+      "three_bedroom_from_usd": 3200
+    },
+    {
+      "state": "New Jersey",
+      "abbr": "NJ",
+      "main_city": "Newark and North Jersey",
+      "miles_from_chicago": 790,
+      "typical_transit": "2–3 days",
+      "studio_from_usd": 1650,
+      "one_bedroom_from_usd": 1900,
+      "two_bedroom_from_usd": 2250,
+      "three_bedroom_from_usd": 2700
+    },
+    {
+      "state": "New Mexico",
+      "abbr": "NM",
+      "main_city": "Albuquerque",
+      "miles_from_chicago": 1330,
+      "typical_transit": "3–5 days",
+      "studio_from_usd": 2400,
+      "one_bedroom_from_usd": 2650,
+      "two_bedroom_from_usd": 3050,
+      "three_bedroom_from_usd": 3550
+    },
+    {
+      "state": "New York",
+      "abbr": "NY",
+      "main_city": "New York City",
+      "miles_from_chicago": 790,
+      "typical_transit": "About 2 days",
+      "studio_from_usd": 2200,
+      "one_bedroom_from_usd": 2450,
+      "two_bedroom_from_usd": 2900,
+      "three_bedroom_from_usd": 3400
+    },
+    {
+      "state": "North Carolina",
+      "abbr": "NC",
+      "main_city": "Charlotte",
+      "miles_from_chicago": 760,
+      "typical_transit": "2–3 days",
+      "studio_from_usd": 1650,
+      "one_bedroom_from_usd": 1900,
+      "two_bedroom_from_usd": 2250,
+      "three_bedroom_from_usd": 2700
+    },
+    {
+      "state": "North Dakota",
+      "abbr": "ND",
+      "main_city": "Fargo",
+      "miles_from_chicago": 640,
+      "typical_transit": "2 days",
+      "studio_from_usd": 1250,
+      "one_bedroom_from_usd": 1400,
+      "two_bedroom_from_usd": 1700,
+      "three_bedroom_from_usd": 2100
+    },
+    {
+      "state": "Ohio",
+      "abbr": "OH",
+      "main_city": "Columbus",
+      "miles_from_chicago": 355,
+      "typical_transit": "1–2 days",
+      "studio_from_usd": 700,
+      "one_bedroom_from_usd": 850,
+      "two_bedroom_from_usd": 1050,
+      "three_bedroom_from_usd": 1300
+    },
+    {
+      "state": "Oklahoma",
+      "abbr": "OK",
+      "main_city": "Oklahoma City",
+      "miles_from_chicago": 800,
+      "typical_transit": "2–3 days",
+      "studio_from_usd": 1650,
+      "one_bedroom_from_usd": 1900,
+      "two_bedroom_from_usd": 2250,
+      "three_bedroom_from_usd": 2700
+    },
+    {
+      "state": "Oregon",
+      "abbr": "OR",
+      "main_city": "Portland",
+      "miles_from_chicago": 2120,
+      "typical_transit": "4–7 days",
+      "studio_from_usd": 2900,
+      "one_bedroom_from_usd": 3250,
+      "two_bedroom_from_usd": 3800,
+      "three_bedroom_from_usd": 4450
+    },
+    {
+      "state": "Pennsylvania",
+      "abbr": "PA",
+      "main_city": "Philadelphia",
+      "miles_from_chicago": 760,
+      "typical_transit": "2–3 days",
+      "studio_from_usd": 1650,
+      "one_bedroom_from_usd": 1900,
+      "two_bedroom_from_usd": 2250,
+      "three_bedroom_from_usd": 2700
+    },
+    {
+      "state": "Rhode Island",
+      "abbr": "RI",
+      "main_city": "Providence",
+      "miles_from_chicago": 980,
+      "typical_transit": "3–4 days",
+      "studio_from_usd": 2000,
+      "one_bedroom_from_usd": 2250,
+      "two_bedroom_from_usd": 2700,
+      "three_bedroom_from_usd": 3200
+    },
+    {
+      "state": "South Carolina",
+      "abbr": "SC",
+      "main_city": "Charleston",
+      "miles_from_chicago": 920,
+      "typical_transit": "2–3 days",
+      "studio_from_usd": 1650,
+      "one_bedroom_from_usd": 1900,
+      "two_bedroom_from_usd": 2250,
+      "three_bedroom_from_usd": 2700
+    },
+    {
+      "state": "South Dakota",
+      "abbr": "SD",
+      "main_city": "Sioux Falls",
+      "miles_from_chicago": 570,
+      "typical_transit": "2 days",
+      "studio_from_usd": 1250,
+      "one_bedroom_from_usd": 1400,
+      "two_bedroom_from_usd": 1700,
+      "three_bedroom_from_usd": 2100
+    },
+    {
+      "state": "Tennessee",
+      "abbr": "TN",
+      "main_city": "Nashville",
+      "miles_from_chicago": 470,
+      "typical_transit": "2 days",
+      "studio_from_usd": 1250,
+      "one_bedroom_from_usd": 1400,
+      "two_bedroom_from_usd": 1700,
+      "three_bedroom_from_usd": 2100
+    },
+    {
+      "state": "Texas",
+      "abbr": "TX",
+      "main_city": "Dallas–Fort Worth",
+      "miles_from_chicago": 1100,
+      "typical_transit": "2–3 days",
+      "studio_from_usd": 1950,
+      "one_bedroom_from_usd": 2150,
+      "two_bedroom_from_usd": 2550,
+      "three_bedroom_from_usd": 3050
+    },
+    {
+      "state": "Utah",
+      "abbr": "UT",
+      "main_city": "Salt Lake City",
+      "miles_from_chicago": 1400,
+      "typical_transit": "3–5 days",
+      "studio_from_usd": 2400,
+      "one_bedroom_from_usd": 2650,
+      "two_bedroom_from_usd": 3050,
+      "three_bedroom_from_usd": 3550
+    },
+    {
+      "state": "Vermont",
+      "abbr": "VT",
+      "main_city": "Burlington",
+      "miles_from_chicago": 890,
+      "typical_transit": "2–3 days",
+      "studio_from_usd": 1650,
+      "one_bedroom_from_usd": 1900,
+      "two_bedroom_from_usd": 2250,
+      "three_bedroom_from_usd": 2700
+    },
+    {
+      "state": "Virginia",
+      "abbr": "VA",
+      "main_city": "Richmond and Northern Virginia",
+      "miles_from_chicago": 800,
+      "typical_transit": "2–3 days",
+      "studio_from_usd": 1650,
+      "one_bedroom_from_usd": 1900,
+      "two_bedroom_from_usd": 2250,
+      "three_bedroom_from_usd": 2700
+    },
+    {
+      "state": "Washington",
+      "abbr": "WA",
+      "main_city": "Seattle",
+      "miles_from_chicago": 2060,
+      "typical_transit": "4–7 days",
+      "studio_from_usd": 2900,
+      "one_bedroom_from_usd": 3250,
+      "two_bedroom_from_usd": 3800,
+      "three_bedroom_from_usd": 4450
+    },
+    {
+      "state": "Washington, DC",
+      "abbr": "DC",
+      "main_city": "Washington",
+      "miles_from_chicago": 700,
+      "typical_transit": "2–3 days",
+      "studio_from_usd": 1650,
+      "one_bedroom_from_usd": 1900,
+      "two_bedroom_from_usd": 2250,
+      "three_bedroom_from_usd": 2700
+    },
+    {
+      "state": "West Virginia",
+      "abbr": "WV",
+      "main_city": "Charleston",
+      "miles_from_chicago": 520,
+      "typical_transit": "2 days",
+      "studio_from_usd": 1250,
+      "one_bedroom_from_usd": 1400,
+      "two_bedroom_from_usd": 1700,
+      "three_bedroom_from_usd": 2100
+    },
+    {
+      "state": "Wisconsin",
+      "abbr": "WI",
+      "main_city": "Milwaukee",
+      "miles_from_chicago": 90,
+      "typical_transit": "1–2 days",
+      "studio_from_usd": 700,
+      "one_bedroom_from_usd": 850,
+      "two_bedroom_from_usd": 1050,
+      "three_bedroom_from_usd": 1300
+    },
+    {
+      "state": "Wyoming",
+      "abbr": "WY",
+      "main_city": "Cheyenne",
+      "miles_from_chicago": 970,
+      "typical_transit": "2–3 days",
+      "studio_from_usd": 1650,
+      "one_bedroom_from_usd": 1900,
+      "two_bedroom_from_usd": 2250,
+      "three_bedroom_from_usd": 2700
+    }
+  ],
+  "move_time_by_building": [
+    {
+      "home_size": "1 bedroom",
+      "move": "Ground floor or house → ground floor",
+      "crew": "2 movers",
+      "typical_hours": "3–4",
+      "from_usd": 399
+    },
+    {
+      "home_size": "1 bedroom",
+      "move": "2nd–3rd floor walk-up → walk-up",
+      "crew": "2 movers",
+      "typical_hours": "3–4.5",
+      "from_usd": 399
+    },
+    {
+      "home_size": "1 bedroom",
+      "move": "4th floor+ walk-up",
+      "crew": "2 movers",
+      "typical_hours": "3.5–5",
+      "from_usd": 460
+    },
+    {
+      "home_size": "1 bedroom",
+      "move": "High-rise → high-rise (COI, elevator)",
+      "crew": "2 movers",
+      "typical_hours": "3.5–5",
+      "from_usd": 460
+    },
+    {
+      "home_size": "1 bedroom",
+      "move": "Chicago → nearby suburb",
+      "crew": "2 movers",
+      "typical_hours": "3.5–5.5",
+      "from_usd": 460
+    },
+    {
+      "home_size": "2 bedroom",
+      "move": "Ground floor or house → ground floor",
+      "crew": "3 movers",
+      "typical_hours": "4–6",
+      "from_usd": 599
+    },
+    {
+      "home_size": "2 bedroom",
+      "move": "2nd–3rd floor walk-up → walk-up",
+      "crew": "3 movers",
+      "typical_hours": "4–6.5",
+      "from_usd": 599
+    },
+    {
+      "home_size": "2 bedroom",
+      "move": "4th floor+ walk-up or long courtyard",
+      "crew": "3 movers",
+      "typical_hours": "4.5–7",
+      "from_usd": 680
+    },
+    {
+      "home_size": "2 bedroom",
+      "move": "High-rise → high-rise (COI, elevator)",
+      "crew": "3 movers",
+      "typical_hours": "4.5–7",
+      "from_usd": 680
+    },
+    {
+      "home_size": "2 bedroom",
+      "move": "Chicago → suburbs",
+      "crew": "3 movers",
+      "typical_hours": "4.5–7.5",
+      "from_usd": 680
+    },
+    {
+      "home_size": "3 bedroom",
+      "move": "3BR apartment or house → ground-level home",
+      "crew": "3 movers",
+      "typical_hours": "5–8",
+      "from_usd": 799
+    },
+    {
+      "home_size": "3 bedroom",
+      "move": "3BR top-floor walk-up (three-flat)",
+      "crew": "3–4 movers",
+      "typical_hours": "5.5–8.5",
+      "from_usd": 880
+    },
+    {
+      "home_size": "3 bedroom",
+      "move": "3BR high-rise condo (COI, elevator)",
+      "crew": "3–4 movers",
+      "typical_hours": "5.5–9",
+      "from_usd": 880
+    },
+    {
+      "home_size": "3 bedroom",
+      "move": "Chicago → suburbs",
+      "crew": "3–4 movers",
+      "typical_hours": "5.5–9.5",
+      "from_usd": 880
+    },
+    {
+      "home_size": "3 bedroom",
+      "move": "Large house, full basement & garage",
+      "crew": "4 movers",
+      "typical_hours": "8+",
+      "from_usd": 1200
+    }
+  ],
+  "chicago_neighborhoods": [
+    {
+      "neighborhood": "Bucktown",
+      "zip_codes": "60647 (south edge 60622)",
+      "typical_buildings": "Two-flats, cottages, lofts, new single-family",
+      "watch_out_for": "1st & last of month, May–Sept",
+      "relix_page": "https://relixmoving.us/movers-bucktown-chicago"
+    },
+    {
+      "neighborhood": "Gold Coast",
+      "zip_codes": "60610, 60611",
+      "typical_buildings": "Doorman high-rises, vintage co-ops, historic homes",
+      "watch_out_for": "COI, service elevator, weekday move hours",
+      "relix_page": "https://relixmoving.us/movers-gold-coast-chicago"
+    },
+    {
+      "neighborhood": "Hyde Park",
+      "zip_codes": "60615, 60637",
+      "typical_buildings": "Courtyard walk-ups, co-ops, townhouses, historic homes",
+      "watch_out_for": "June and late Aug–Sept (academic calendar)",
+      "relix_page": "https://relixmoving.us/movers-hyde-park-chicago"
+    },
+    {
+      "neighborhood": "Lakeview",
+      "zip_codes": "60613, 60657",
+      "typical_buildings": "Courtyard walk-ups, 2–3 flats, lakefront high-rises",
+      "watch_out_for": "1st & last of month, May–Sept",
+      "relix_page": "https://relixmoving.us/movers-lakeview-chicago"
+    },
+    {
+      "neighborhood": "Lincoln Park",
+      "zip_codes": "60614 (parts of 60610)",
+      "typical_buildings": "Greystones, rowhouses, walk-ups, lakefront high-rises",
+      "watch_out_for": "May–Sept; DePaul move-in late Aug–Sept",
+      "relix_page": "https://relixmoving.us/movers-lincoln-park-chicago"
+    },
+    {
+      "neighborhood": "Logan Square",
+      "zip_codes": "60647, parts of 60618 & 60639",
+      "typical_buildings": "Greystones, 2–3 flats, bungalows, new mid-rise condos",
+      "watch_out_for": "Wide boulevards + narrow side streets with alleys",
+      "relix_page": "https://relixmoving.us/movers-logan-square-chicago"
+    },
+    {
+      "neighborhood": "River North",
+      "zip_codes": "60654, 60610, 60611",
+      "typical_buildings": "High-rise rentals, loft conversions, condo towers",
+      "watch_out_for": "Downtown traffic and dock time slots",
+      "relix_page": "https://relixmoving.us/movers-river-north-chicago"
+    },
+    {
+      "neighborhood": "South Loop",
+      "zip_codes": "60605, 60616 (parts of 60607)",
+      "typical_buildings": "High-rises, loft conversions, townhomes",
+      "watch_out_for": "Soldier Field & Grant Park event days",
+      "relix_page": "https://relixmoving.us/movers-south-loop-chicago"
+    },
+    {
+      "neighborhood": "West Loop",
+      "zip_codes": "60607, 60661, parts of 60606",
+      "typical_buildings": "Loft conversions, new high-rises, mid-rise condos",
+      "watch_out_for": "COI + dock or elevator booking",
+      "relix_page": "https://relixmoving.us/movers-west-loop-chicago"
+    },
+    {
+      "neighborhood": "Wicker Park",
+      "zip_codes": "60622",
+      "typical_buildings": "Victorian homes, walk-ups, loft & new condos",
+      "watch_out_for": "Milwaukee & Division — busy, little parking",
+      "relix_page": "https://relixmoving.us/movers-wicker-park-chicago"
+    }
+  ],
+  "drive_it_yourself_estimates": [
+    {
+      "destination": "Alabama",
+      "main_city": "Birmingham",
+      "miles_one_way": 660,
+      "driving_hours_estimate": 12,
+      "truck_fuel_gallons_estimate": 70,
+      "relix_two_bedroom_from_usd": 1700
+    },
+    {
+      "destination": "Arizona",
+      "main_city": "Phoenix",
+      "miles_one_way": 1750,
+      "driving_hours_estimate": 32,
+      "truck_fuel_gallons_estimate": 180,
+      "relix_two_bedroom_from_usd": 3050
+    },
+    {
+      "destination": "Arkansas",
+      "main_city": "Little Rock",
+      "miles_one_way": 660,
+      "driving_hours_estimate": 12,
+      "truck_fuel_gallons_estimate": 70,
+      "relix_two_bedroom_from_usd": 1700
+    },
+    {
+      "destination": "California",
+      "main_city": "Los Angeles",
+      "miles_one_way": 2000,
+      "driving_hours_estimate": 36,
+      "truck_fuel_gallons_estimate": 200,
+      "relix_two_bedroom_from_usd": 3950
+    },
+    {
+      "destination": "Colorado",
+      "main_city": "Denver",
+      "miles_one_way": 1000,
+      "driving_hours_estimate": 18,
+      "truck_fuel_gallons_estimate": 100,
+      "relix_two_bedroom_from_usd": 2700
+    },
+    {
+      "destination": "Connecticut",
+      "main_city": "Hartford",
+      "miles_one_way": 880,
+      "driving_hours_estimate": 16,
+      "truck_fuel_gallons_estimate": 90,
+      "relix_two_bedroom_from_usd": 2250
+    },
+    {
+      "destination": "Delaware",
+      "main_city": "Wilmington",
+      "miles_one_way": 760,
+      "driving_hours_estimate": 14,
+      "truck_fuel_gallons_estimate": 80,
+      "relix_two_bedroom_from_usd": 2250
+    },
+    {
+      "destination": "Florida",
+      "main_city": "Orlando and Tampa",
+      "miles_one_way": 1200,
+      "driving_hours_estimate": 22,
+      "truck_fuel_gallons_estimate": 120,
+      "relix_two_bedroom_from_usd": 3250
+    },
+    {
+      "destination": "Georgia",
+      "main_city": "Atlanta",
+      "miles_one_way": 715,
+      "driving_hours_estimate": 13,
+      "truck_fuel_gallons_estimate": 70,
+      "relix_two_bedroom_from_usd": 2250
+    },
+    {
+      "destination": "Idaho",
+      "main_city": "Boise",
+      "miles_one_way": 1700,
+      "driving_hours_estimate": 31,
+      "truck_fuel_gallons_estimate": 170,
+      "relix_two_bedroom_from_usd": 3050
+    },
+    {
+      "destination": "Indiana",
+      "main_city": "Indianapolis",
+      "miles_one_way": 180,
+      "driving_hours_estimate": 3,
+      "truck_fuel_gallons_estimate": 20,
+      "relix_two_bedroom_from_usd": 1050
+    },
+    {
+      "destination": "Iowa",
+      "main_city": "Des Moines",
+      "miles_one_way": 330,
+      "driving_hours_estimate": 6,
+      "truck_fuel_gallons_estimate": 30,
+      "relix_two_bedroom_from_usd": 1050
+    },
+    {
+      "destination": "Kansas",
+      "main_city": "Kansas City area",
+      "miles_one_way": 510,
+      "driving_hours_estimate": 9,
+      "truck_fuel_gallons_estimate": 50,
+      "relix_two_bedroom_from_usd": 1700
+    },
+    {
+      "destination": "Kentucky",
+      "main_city": "Louisville",
+      "miles_one_way": 300,
+      "driving_hours_estimate": 5,
+      "truck_fuel_gallons_estimate": 30,
+      "relix_two_bedroom_from_usd": 1050
+    },
+    {
+      "destination": "Louisiana",
+      "main_city": "New Orleans",
+      "miles_one_way": 925,
+      "driving_hours_estimate": 17,
+      "truck_fuel_gallons_estimate": 90,
+      "relix_two_bedroom_from_usd": 2250
+    },
+    {
+      "destination": "Maine",
+      "main_city": "Portland",
+      "miles_one_way": 1100,
+      "driving_hours_estimate": 20,
+      "truck_fuel_gallons_estimate": 110,
+      "relix_two_bedroom_from_usd": 2700
+    },
+    {
+      "destination": "Maryland",
+      "main_city": "Baltimore",
+      "miles_one_way": 700,
+      "driving_hours_estimate": 13,
+      "truck_fuel_gallons_estimate": 70,
+      "relix_two_bedroom_from_usd": 2250
+    },
+    {
+      "destination": "Massachusetts",
+      "main_city": "Boston",
+      "miles_one_way": 980,
+      "driving_hours_estimate": 18,
+      "truck_fuel_gallons_estimate": 100,
+      "relix_two_bedroom_from_usd": 2700
+    },
+    {
+      "destination": "Michigan",
+      "main_city": "Detroit",
+      "miles_one_way": 280,
+      "driving_hours_estimate": 5,
+      "truck_fuel_gallons_estimate": 30,
+      "relix_two_bedroom_from_usd": 1050
+    },
+    {
+      "destination": "Minnesota",
+      "main_city": "Minneapolis–St. Paul",
+      "miles_one_way": 410,
+      "driving_hours_estimate": 7,
+      "truck_fuel_gallons_estimate": 40,
+      "relix_two_bedroom_from_usd": 1700
+    },
+    {
+      "destination": "Mississippi",
+      "main_city": "Jackson",
+      "miles_one_way": 750,
+      "driving_hours_estimate": 14,
+      "truck_fuel_gallons_estimate": 80,
+      "relix_two_bedroom_from_usd": 2250
+    },
+    {
+      "destination": "Missouri",
+      "main_city": "St. Louis",
+      "miles_one_way": 300,
+      "driving_hours_estimate": 5,
+      "truck_fuel_gallons_estimate": 30,
+      "relix_two_bedroom_from_usd": 1050
+    },
+    {
+      "destination": "Montana",
+      "main_city": "Billings and Bozeman",
+      "miles_one_way": 1240,
+      "driving_hours_estimate": 23,
+      "truck_fuel_gallons_estimate": 120,
+      "relix_two_bedroom_from_usd": 2700
+    },
+    {
+      "destination": "Nebraska",
+      "main_city": "Omaha",
+      "miles_one_way": 470,
+      "driving_hours_estimate": 9,
+      "truck_fuel_gallons_estimate": 50,
+      "relix_two_bedroom_from_usd": 1700
+    },
+    {
+      "destination": "Nevada",
+      "main_city": "Las Vegas",
+      "miles_one_way": 1750,
+      "driving_hours_estimate": 32,
+      "truck_fuel_gallons_estimate": 180,
+      "relix_two_bedroom_from_usd": 3050
+    },
+    {
+      "destination": "New Hampshire",
+      "main_city": "Manchester",
+      "miles_one_way": 1000,
+      "driving_hours_estimate": 18,
+      "truck_fuel_gallons_estimate": 100,
+      "relix_two_bedroom_from_usd": 2700
+    },
+    {
+      "destination": "New Jersey",
+      "main_city": "Newark and North Jersey",
+      "miles_one_way": 790,
+      "driving_hours_estimate": 14,
+      "truck_fuel_gallons_estimate": 80,
+      "relix_two_bedroom_from_usd": 2250
+    },
+    {
+      "destination": "New Mexico",
+      "main_city": "Albuquerque",
+      "miles_one_way": 1330,
+      "driving_hours_estimate": 24,
+      "truck_fuel_gallons_estimate": 130,
+      "relix_two_bedroom_from_usd": 3050
+    },
+    {
+      "destination": "New York",
+      "main_city": "New York City",
+      "miles_one_way": 790,
+      "driving_hours_estimate": 14,
+      "truck_fuel_gallons_estimate": 80,
+      "relix_two_bedroom_from_usd": 2900
+    },
+    {
+      "destination": "North Carolina",
+      "main_city": "Charlotte",
+      "miles_one_way": 760,
+      "driving_hours_estimate": 14,
+      "truck_fuel_gallons_estimate": 80,
+      "relix_two_bedroom_from_usd": 2250
+    },
+    {
+      "destination": "North Dakota",
+      "main_city": "Fargo",
+      "miles_one_way": 640,
+      "driving_hours_estimate": 12,
+      "truck_fuel_gallons_estimate": 60,
+      "relix_two_bedroom_from_usd": 1700
+    },
+    {
+      "destination": "Ohio",
+      "main_city": "Columbus",
+      "miles_one_way": 355,
+      "driving_hours_estimate": 6,
+      "truck_fuel_gallons_estimate": 40,
+      "relix_two_bedroom_from_usd": 1050
+    },
+    {
+      "destination": "Oklahoma",
+      "main_city": "Oklahoma City",
+      "miles_one_way": 800,
+      "driving_hours_estimate": 15,
+      "truck_fuel_gallons_estimate": 80,
+      "relix_two_bedroom_from_usd": 2250
+    },
+    {
+      "destination": "Oregon",
+      "main_city": "Portland",
+      "miles_one_way": 2120,
+      "driving_hours_estimate": 39,
+      "truck_fuel_gallons_estimate": 210,
+      "relix_two_bedroom_from_usd": 3800
+    },
+    {
+      "destination": "Pennsylvania",
+      "main_city": "Philadelphia",
+      "miles_one_way": 760,
+      "driving_hours_estimate": 14,
+      "truck_fuel_gallons_estimate": 80,
+      "relix_two_bedroom_from_usd": 2250
+    },
+    {
+      "destination": "Rhode Island",
+      "main_city": "Providence",
+      "miles_one_way": 980,
+      "driving_hours_estimate": 18,
+      "truck_fuel_gallons_estimate": 100,
+      "relix_two_bedroom_from_usd": 2700
+    },
+    {
+      "destination": "South Carolina",
+      "main_city": "Charleston",
+      "miles_one_way": 920,
+      "driving_hours_estimate": 17,
+      "truck_fuel_gallons_estimate": 90,
+      "relix_two_bedroom_from_usd": 2250
+    },
+    {
+      "destination": "South Dakota",
+      "main_city": "Sioux Falls",
+      "miles_one_way": 570,
+      "driving_hours_estimate": 10,
+      "truck_fuel_gallons_estimate": 60,
+      "relix_two_bedroom_from_usd": 1700
+    },
+    {
+      "destination": "Tennessee",
+      "main_city": "Nashville",
+      "miles_one_way": 470,
+      "driving_hours_estimate": 9,
+      "truck_fuel_gallons_estimate": 50,
+      "relix_two_bedroom_from_usd": 1700
+    },
+    {
+      "destination": "Texas",
+      "main_city": "Dallas–Fort Worth",
+      "miles_one_way": 1100,
+      "driving_hours_estimate": 20,
+      "truck_fuel_gallons_estimate": 110,
+      "relix_two_bedroom_from_usd": 2550
+    },
+    {
+      "destination": "Utah",
+      "main_city": "Salt Lake City",
+      "miles_one_way": 1400,
+      "driving_hours_estimate": 25,
+      "truck_fuel_gallons_estimate": 140,
+      "relix_two_bedroom_from_usd": 3050
+    },
+    {
+      "destination": "Vermont",
+      "main_city": "Burlington",
+      "miles_one_way": 890,
+      "driving_hours_estimate": 16,
+      "truck_fuel_gallons_estimate": 90,
+      "relix_two_bedroom_from_usd": 2250
+    },
+    {
+      "destination": "Virginia",
+      "main_city": "Richmond and Northern Virginia",
+      "miles_one_way": 800,
+      "driving_hours_estimate": 15,
+      "truck_fuel_gallons_estimate": 80,
+      "relix_two_bedroom_from_usd": 2250
+    },
+    {
+      "destination": "Washington",
+      "main_city": "Seattle",
+      "miles_one_way": 2060,
+      "driving_hours_estimate": 37,
+      "truck_fuel_gallons_estimate": 210,
+      "relix_two_bedroom_from_usd": 3800
+    },
+    {
+      "destination": "Washington, DC",
+      "main_city": "Washington",
+      "miles_one_way": 700,
+      "driving_hours_estimate": 13,
+      "truck_fuel_gallons_estimate": 70,
+      "relix_two_bedroom_from_usd": 2250
+    },
+    {
+      "destination": "West Virginia",
+      "main_city": "Charleston",
+      "miles_one_way": 520,
+      "driving_hours_estimate": 9,
+      "truck_fuel_gallons_estimate": 50,
+      "relix_two_bedroom_from_usd": 1700
+    },
+    {
+      "destination": "Wisconsin",
+      "main_city": "Milwaukee",
+      "miles_one_way": 90,
+      "driving_hours_estimate": 2,
+      "truck_fuel_gallons_estimate": 10,
+      "relix_two_bedroom_from_usd": 1050
+    },
+    {
+      "destination": "Wyoming",
+      "main_city": "Cheyenne",
+      "miles_one_way": 970,
+      "driving_hours_estimate": 18,
+      "truck_fuel_gallons_estimate": 100,
+      "relix_two_bedroom_from_usd": 2250
+    }
+  ],
+  "packing_materials": [
+    {
+      "material": "Small box",
+      "size": "1.5 cu ft",
+      "use_for": "Books, tools, canned food, heavy small items",
+      "tip": "Keep it light enough for one person",
+      "quantity_2_bedroom": "20-25"
+    },
+    {
+      "material": "Medium box",
+      "size": "3.0 cu ft",
+      "use_for": "Kitchenware, toys, folded clothes",
+      "tip": "The everyday box",
+      "quantity_2_bedroom": "15-20"
+    },
+    {
+      "material": "Large box",
+      "size": "4.5 cu ft",
+      "use_for": "Pillows, bedding, lampshades",
+      "tip": "Light items only",
+      "quantity_2_bedroom": "8-10"
+    },
+    {
+      "material": "Wardrobe box",
+      "size": "Tall, with a hanging bar",
+      "use_for": "Clothes on hangers",
+      "tip": "Clothes move straight from closet to closet",
+      "quantity_2_bedroom": "5-8"
+    },
+    {
+      "material": "Packing paper",
+      "size": "Pack",
+      "use_for": "Plates, glasses, filling gaps",
+      "tip": "Plates stand on edge, never flat",
+      "quantity_2_bedroom": "2-3 packs"
+    },
+    {
+      "material": "Bubble wrap",
+      "size": "Roll",
+      "use_for": "Glass, screens, ceramics",
+      "tip": "Paper first, then bubble wrap",
+      "quantity_2_bedroom": "1 roll"
+    },
+    {
+      "material": "Packing tape",
+      "size": "Roll",
+      "use_for": "Box bottoms and tops",
+      "tip": "Two strips on every bottom seam",
+      "quantity_2_bedroom": "3-5 rolls"
+    },
+    {
+      "material": "Mattress bag",
+      "size": "By mattress size",
+      "use_for": "Mattress and box spring",
+      "tip": "One bag for each",
+      "quantity_2_bedroom": "1 per mattress"
+    },
+    {
+      "material": "Moving blanket",
+      "size": "Standard quilted pad",
+      "use_for": "Wood furniture, appliances, tables",
+      "tip": "Blanket first, tape or stretch wrap over it, no tape on wood",
+      "quantity_2_bedroom": "Brought by the movers"
+    },
+    {
+      "material": "Stretch wrap",
+      "size": "Roll",
+      "use_for": "Sofas, drawers, blanketed furniture",
+      "tip": "Holds doors and drawers shut",
+      "quantity_2_bedroom": "Usually brought by the movers"
+    }
+  ],
+  "item_protection": [
+    {
+      "item": "Sofa",
+      "how_to_protect": "Blanket on the arms and back, then stretch wrap",
+      "tip": "Measure the sofa and the tightest stair turn before moving day"
+    },
+    {
+      "item": "Mattress",
+      "how_to_protect": "Zip or slide-on mattress bag",
+      "tip": "Carry on its side, never folded"
+    },
+    {
+      "item": "Bed frame",
+      "how_to_protect": "Taken apart, rails blanketed together",
+      "tip": "Bolts go in a labelled bag taped to the headboard"
+    },
+    {
+      "item": "Dresser",
+      "how_to_protect": "Blanket, then stretch wrap to hold the drawers",
+      "tip": "Light clothes can stay; take out anything heavy or breakable"
+    },
+    {
+      "item": "Dining table",
+      "how_to_protect": "Legs off, top blanketed on both faces",
+      "tip": "Travels on its edge, not flat"
+    },
+    {
+      "item": "Glass or marble top",
+      "how_to_protect": "Paper, blanket, flat carton or crate",
+      "tip": "Always on its edge; tell the mover about it in the quote"
+    },
+    {
+      "item": "TV",
+      "how_to_protect": "TV box or screen-side foam and blanket",
+      "tip": "Upright, never face down; photograph the cables first"
+    },
+    {
+      "item": "Mirrors and art",
+      "how_to_protect": "Corner protectors and a flat carton",
+      "tip": "Stand on edge between two soft, flat items"
+    },
+    {
+      "item": "Lamps",
+      "how_to_protect": "Base in paper, shade in its own box",
+      "tip": "Bulb out first"
+    },
+    {
+      "item": "Plates and glasses",
+      "how_to_protect": "Paper around each piece, cell box for glasses",
+      "tip": "Plates on edge; no empty space in the box"
+    },
+    {
+      "item": "Books",
+      "how_to_protect": "Small boxes only",
+      "tip": "A large box of books is too heavy to carry safely"
+    },
+    {
+      "item": "Hanging clothes",
+      "how_to_protect": "Wardrobe box",
+      "tip": "Shoes fit in the bottom"
+    },
+    {
+      "item": "Computer and monitor",
+      "how_to_protect": "Original box, or bubble wrap and a snug box",
+      "tip": "Back up the data and carry drives with you"
+    },
+    {
+      "item": "Fridge",
+      "how_to_protect": "Emptied and dry, doors held with stretch wrap",
+      "tip": "Unplug the day before; let it stand upright before plugging in again"
+    },
+    {
+      "item": "Washer",
+      "how_to_protect": "Drum secured with its transport bolts",
+      "tip": "Water off and hoses drained the day before"
+    },
+    {
+      "item": "Plants",
+      "how_to_protect": "Open box, kept in your own car",
+      "tip": "Most movers do not take plants between states; in winter they freeze in a truck"
+    },
+    {
+      "item": "Piano",
+      "how_to_protect": "Keyboard lid closed, blankets, piano board and straps",
+      "tip": "Never on its own casters over a threshold; tune it after it settles"
+    },
+    {
+      "item": "Exercise bike or treadmill",
+      "how_to_protect": "Screen wrapped, deck folded and locked",
+      "tip": "Quoted individually"
+    }
+  ],
+  "us_states": [
+    {
+      "state": "Alabama",
+      "abbr": "AL",
+      "in_state_mover_license": "Yes",
+      "mover_oversight": "Alabama Public Service Commission",
+      "mover_oversight_url": "https://www.pscpublicaccess.alabama.gov/pscpublicaccess/Config/Alabama/PSC/TelecomSearch/TelecomSearch.html",
+      "car_registration_deadline": "30 days",
+      "car_registration_url": "https://www.revenue.alabama.gov/faqs/i-just-moved-to-alabama-how-long-do-i-have-before-i-must-register-my-vehicle",
+      "driver_license_deadline": "30 days",
+      "driver_license_url": "https://alaleg.gov/code-of-alabama?section=32-6-1",
+      "people_moved_out_2024": "97700",
+      "people_moved_in_2024": "119900",
+      "top_destinations_2024": "Georgia, Florida, Tennessee"
+    },
+    {
+      "state": "Alaska",
+      "abbr": "AK",
+      "in_state_mover_license": "No",
+      "mover_oversight": "No mover license; consumer complaints go to the Attorney General",
+      "mover_oversight_url": "https://law.alaska.gov/department/civil/consumer/cpindex.html",
+      "car_registration_deadline": "",
+      "car_registration_url": "https://dmv.alaska.gov/",
+      "driver_license_deadline": "",
+      "driver_license_url": "https://dmv.alaska.gov/",
+      "people_moved_out_2024": "40600",
+      "people_moved_in_2024": "30000",
+      "top_destinations_2024": "Colorado, Washington, California"
+    },
+    {
+      "state": "Arizona",
+      "abbr": "AZ",
+      "in_state_mover_license": "No",
+      "mover_oversight": "No mover license; complaints go to the Department of Public Safety",
+      "mover_oversight_url": "https://azdps.gov/form/azdps-hhg-webform",
+      "car_registration_deadline": "Right away",
+      "car_registration_url": "https://azdot.gov/mvd/services/vehicle-services/title-and-registration/out-state-vehicles",
+      "driver_license_deadline": "",
+      "driver_license_url": "https://azdot.gov/mvd",
+      "people_moved_out_2024": "179800",
+      "people_moved_in_2024": "234900",
+      "top_destinations_2024": "California, Texas, Colorado"
+    },
+    {
+      "state": "Arkansas",
+      "abbr": "AR",
+      "in_state_mover_license": "Yes",
+      "mover_oversight": "Arkansas Department of Transportation",
+      "mover_oversight_url": "https://ardot.gov/divisions/legal/arkansas-intrastate-authority/",
+      "car_registration_deadline": "",
+      "car_registration_url": "https://www.dfa.arkansas.gov/office/motor-vehicle/faqs-for-dsmv/",
+      "driver_license_deadline": "30 days",
+      "driver_license_url": "https://media.ark.org/dps/Arkansas-DL-Study-Guide-English_11122026.pdf",
+      "people_moved_out_2024": "56800",
+      "people_moved_in_2024": "62900",
+      "top_destinations_2024": "Texas, Oklahoma, Missouri"
+    },
+    {
+      "state": "California",
+      "abbr": "CA",
+      "in_state_mover_license": "Yes",
+      "mover_oversight": "Bureau of Household Goods and Services",
+      "mover_oversight_url": "https://search.dca.ca.gov/hhm_search",
+      "car_registration_deadline": "20 days",
+      "car_registration_url": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/vehicle-registration-requirements/",
+      "driver_license_deadline": "",
+      "driver_license_url": "https://www.dmv.ca.gov/",
+      "people_moved_out_2024": "661200",
+      "people_moved_in_2024": "406900",
+      "top_destinations_2024": "Texas, Nevada, Arizona"
+    },
+    {
+      "state": "Colorado",
+      "abbr": "CO",
+      "in_state_mover_license": "Yes",
+      "mover_oversight": "Colorado Public Utilities Commission",
+      "mover_oversight_url": "https://puc.colorado.gov/movers",
+      "car_registration_deadline": "90 days",
+      "car_registration_url": "https://dmv.colorado.gov/coming-colorado",
+      "driver_license_deadline": "30 days",
+      "driver_license_url": "https://dmv.colorado.gov/im-driver-new-colorado",
+      "people_moved_out_2024": "206700",
+      "people_moved_in_2024": "182500",
+      "top_destinations_2024": "Texas, California, Arizona"
+    },
+    {
+      "state": "Connecticut",
+      "abbr": "CT",
+      "in_state_mover_license": "Yes",
+      "mover_oversight": "Connecticut Department of Transportation",
+      "mover_oversight_url": "https://www.elicense.ct.gov/",
+      "car_registration_deadline": "90 days",
+      "car_registration_url": "https://portal.ct.gov/dmv/vehicle-services/transfer-registration-ct",
+      "driver_license_deadline": "90 days",
+      "driver_license_url": "https://portal.ct.gov/dmv/licenses-permits-ids/transfer-out-of-state-license",
+      "people_moved_out_2024": "88500",
+      "people_moved_in_2024": "82700",
+      "top_destinations_2024": "New York, Massachusetts, Florida"
+    },
+    {
+      "state": "Delaware",
+      "abbr": "DE",
+      "in_state_mover_license": "No",
+      "mover_oversight": "No mover license beyond a business license; complaints go to the Attorney General",
+      "mover_oversight_url": "https://attorneygeneral.delaware.gov/fraud/cmu/complaint/",
+      "car_registration_deadline": "60 days",
+      "car_registration_url": "https://dmv.de.gov/forms/other_forms/pdfs/ve_frm_newresid.pdf",
+      "driver_license_deadline": "60 days",
+      "driver_license_url": "https://citizen.dmv.de.gov/forms/driver_serv_forms/pdfs/dr_frm_manual.pdf",
+      "people_moved_out_2024": "29700",
+      "people_moved_in_2024": "34600",
+      "top_destinations_2024": "Pennsylvania, Maryland, New Jersey"
+    },
+    {
+      "state": "District of Columbia",
+      "abbr": "DC",
+      "in_state_mover_license": "Yes",
+      "mover_oversight": "Department of Licensing and Consumer Protection",
+      "mover_oversight_url": "https://mybusiness.dc.gov/",
+      "car_registration_deadline": "",
+      "car_registration_url": "https://dmv.dc.gov/",
+      "driver_license_deadline": "",
+      "driver_license_url": "https://dmv.dc.gov/",
+      "people_moved_out_2024": "",
+      "people_moved_in_2024": "",
+      "top_destinations_2024": ""
+    },
+    {
+      "state": "Florida",
+      "abbr": "FL",
+      "in_state_mover_license": "Registration",
+      "mover_oversight": "Department of Agriculture and Consumer Services",
+      "mover_oversight_url": "https://www.fdacs.gov/Consumer-Resources/Business-Search",
+      "car_registration_deadline": "10 days",
+      "car_registration_url": "https://www.flhsmv.gov/new-resident/",
+      "driver_license_deadline": "30 days",
+      "driver_license_url": "https://www.flhsmv.gov/new-resident/",
+      "people_moved_out_2024": "506200",
+      "people_moved_in_2024": "573900",
+      "top_destinations_2024": "Georgia, Texas, North Carolina"
+    },
+    {
+      "state": "Georgia",
+      "abbr": "GA",
+      "in_state_mover_license": "Yes",
+      "mover_oversight": "Georgia Department of Public Safety",
+      "mover_oversight_url": "https://regulatorycompliance.gamccd.net/public/",
+      "car_registration_deadline": "30 days",
+      "car_registration_url": "https://dor.georgia.gov/motor-vehicles/vehicle-registration-license-plates/new-georgia",
+      "driver_license_deadline": "30 days",
+      "driver_license_url": "https://dds.georgia.gov/drivers-manual",
+      "people_moved_out_2024": "229500",
+      "people_moved_in_2024": "266500",
+      "top_destinations_2024": "Florida, Texas, North Carolina"
+    },
+    {
+      "state": "Hawaii",
+      "abbr": "HI",
+      "in_state_mover_license": "Yes",
+      "mover_oversight": "Hawaii Public Utilities Commission",
+      "mover_oversight_url": "https://hpuc.my.site.com/cdms/s/reports?report=Active%20Motor%20Carriers%20Report",
+      "car_registration_deadline": "",
+      "car_registration_url": "https://www.honolulu.gov/csd/drivers-license-procedures/",
+      "driver_license_deadline": "",
+      "driver_license_url": "https://www.honolulu.gov/csd/drivers-license-procedures/",
+      "people_moved_out_2024": "53200",
+      "people_moved_in_2024": "53700",
+      "top_destinations_2024": "California, Texas, Florida"
+    },
+    {
+      "state": "Idaho",
+      "abbr": "ID",
+      "in_state_mover_license": "No",
+      "mover_oversight": "No mover license; complaints go to the Attorney General",
+      "mover_oversight_url": "https://www.ag.idaho.gov/consumer-protection/",
+      "car_registration_deadline": "30 days",
+      "car_registration_url": "https://itd.idaho.gov/guide/new-to-idaho/",
+      "driver_license_deadline": "30 days",
+      "driver_license_url": "https://itd.idaho.gov/guide/new-to-idaho/",
+      "people_moved_out_2024": "60400",
+      "people_moved_in_2024": "72800",
+      "top_destinations_2024": "Utah, Washington, California"
+    },
+    {
+      "state": "Illinois",
+      "abbr": "IL",
+      "in_state_mover_license": "Yes",
+      "mover_oversight": "Illinois Commerce Commission",
+      "mover_oversight_url": "https://icc.illinois.gov/emdb/mcis/search",
+      "car_registration_deadline": "30 days",
+      "car_registration_url": "https://www.ilga.gov/documents/legislation/ilcs/documents/062500050K3-801.htm",
+      "driver_license_deadline": "90 days",
+      "driver_license_url": "https://www.ilsos.gov/services/newresidents.html",
+      "people_moved_out_2024": "282800",
+      "people_moved_in_2024": "200300",
+      "top_destinations_2024": "Indiana, Florida, Wisconsin"
+    },
+    {
+      "state": "Indiana",
+      "abbr": "IN",
+      "in_state_mover_license": "Yes",
+      "mover_oversight": "Indiana Department of Revenue, Motor Carrier Services",
+      "mover_oversight_url": "https://www.in.gov/attorneygeneral/consumer-protection-division/file-a-complaint/",
+      "car_registration_deadline": "60 days",
+      "car_registration_url": "https://www.in.gov/bmv/licenses-permits-ids/new-indiana-residents/index.html",
+      "driver_license_deadline": "60 days",
+      "driver_license_url": "https://www.in.gov/bmv/licenses-permits-ids/new-indiana-residents",
+      "people_moved_out_2024": "130700",
+      "people_moved_in_2024": "134000",
+      "top_destinations_2024": "Florida, Illinois, Ohio"
+    },
+    {
+      "state": "Iowa",
+      "abbr": "IA",
+      "in_state_mover_license": "Yes",
+      "mover_oversight": "Iowa Department of Transportation",
+      "mover_oversight_url": "https://www.iowaattorneygeneral.gov/for-consumers/file-a-consumer-complaint",
+      "car_registration_deadline": "30 days",
+      "car_registration_url": "https://iowadot.gov/mvd/vehicleregistration",
+      "driver_license_deadline": "30 days",
+      "driver_license_url": "https://www.legis.iowa.gov/docs/code/321.1A.pdf",
+      "people_moved_out_2024": "69600",
+      "people_moved_in_2024": "59900",
+      "top_destinations_2024": "Illinois, Nebraska, Minnesota"
+    },
+    {
+      "state": "Kansas",
+      "abbr": "KS",
+      "in_state_mover_license": "Yes",
+      "mover_oversight": "Kansas Corporation Commission",
+      "mover_oversight_url": "https://www.kcc.ks.gov/motor-carrier-search",
+      "car_registration_deadline": "90 days",
+      "car_registration_url": "https://ksrevenue.gov/dovtitlefaq.html",
+      "driver_license_deadline": "90 days",
+      "driver_license_url": "https://www.ksrevenue.gov/pdf/dlhb.pdf",
+      "people_moved_out_2024": "83800",
+      "people_moved_in_2024": "83700",
+      "top_destinations_2024": "Missouri, Texas, Florida"
+    },
+    {
+      "state": "Kentucky",
+      "abbr": "KY",
+      "in_state_mover_license": "Yes",
+      "mover_oversight": "Kentucky Transportation Cabinet",
+      "mover_oversight_url": "https://apps.transportation.ky.gov/MotorCarrierPortal/",
+      "car_registration_deadline": "10-15 days",
+      "car_registration_url": "https://drive.ky.gov/Drivers/Pages/New-To-Kentucky.aspx",
+      "driver_license_deadline": "30 days",
+      "driver_license_url": "https://drive.ky.gov/Drivers/Pages/New-To-Kentucky.aspx",
+      "people_moved_out_2024": "82600",
+      "people_moved_in_2024": "95800",
+      "top_destinations_2024": "Ohio, Indiana, Florida"
+    },
+    {
+      "state": "Louisiana",
+      "abbr": "LA",
+      "in_state_mover_license": "Yes",
+      "mover_oversight": "Louisiana Public Service Commission",
+      "mover_oversight_url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/lpsc-web-portal",
+      "car_registration_deadline": "30 days",
+      "car_registration_url": "https://www.legis.la.gov/Legis/Law.aspx?d=1017802",
+      "driver_license_deadline": "30 days",
+      "driver_license_url": "https://expresslane.la.gov/omv/drivers/personal-driver-s-licenses/license-transfers/",
+      "people_moved_out_2024": "84200",
+      "people_moved_in_2024": "72000",
+      "top_destinations_2024": "Texas, Mississippi, Georgia"
+    },
+    {
+      "state": "Maine",
+      "abbr": "ME",
+      "in_state_mover_license": "No",
+      "mover_oversight": "No mover license; complaints go to the Attorney General",
+      "mover_oversight_url": "https://www.maine.gov/ag/consumer/complaints/",
+      "car_registration_deadline": "30 days",
+      "car_registration_url": "https://www.maine.gov/sos/bmv/vehicles/registering-a-car",
+      "driver_license_deadline": "",
+      "driver_license_url": "https://www.maine.gov/sos/bmv/",
+      "people_moved_out_2024": "28100",
+      "people_moved_in_2024": "35900",
+      "top_destinations_2024": "Massachusetts, Florida, New Hampshire"
+    },
+    {
+      "state": "Maryland",
+      "abbr": "MD",
+      "in_state_mover_license": "Registration",
+      "mover_oversight": "Maryland Department of Labor",
+      "mover_oversight_url": "https://www.dllr.state.md.us/cgi-bin/ElectronicLicensing/HGM/HHG_search.cgi",
+      "car_registration_deadline": "60 days",
+      "car_registration_url": "https://mva.maryland.gov/your-mva-guide/new-maryland-residents/title-register-your-vehicle",
+      "driver_license_deadline": "60 days",
+      "driver_license_url": "https://mva.maryland.gov/your-mva-guide/new-maryland-residents/get-maryland-drivers-license-or-id-card",
+      "people_moved_out_2024": "159100",
+      "people_moved_in_2024": "164400",
+      "top_destinations_2024": "Virginia, Pennsylvania, Florida"
+    },
+    {
+      "state": "Massachusetts",
+      "abbr": "MA",
+      "in_state_mover_license": "Yes",
+      "mover_oversight": "Department of Public Utilities",
+      "mover_oversight_url": "https://www.mass.gov/info-details/moving-companies-regulated-by-the-department-of-public-utilities-dpu",
+      "car_registration_deadline": "",
+      "car_registration_url": "https://www.mass.gov/how-to/transfer-your-registration-and-title-from-out-of-state",
+      "driver_license_deadline": "",
+      "driver_license_url": "https://www.mass.gov/orgs/massachusetts-registry-of-motor-vehicles",
+      "people_moved_out_2024": "182900",
+      "people_moved_in_2024": "152900",
+      "top_destinations_2024": "Florida, New Hampshire, New York"
+    },
+    {
+      "state": "Michigan",
+      "abbr": "MI",
+      "in_state_mover_license": "Yes",
+      "mover_oversight": "Michigan State Police, Commercial Vehicle Enforcement",
+      "mover_oversight_url": "https://www.michigan.gov/msp/divisions/cved/regulatory",
+      "car_registration_deadline": "Right away",
+      "car_registration_url": "https://www.michigan.gov/sos/license-id/new-michigan-residents",
+      "driver_license_deadline": "",
+      "driver_license_url": "https://www.michigan.gov/sos",
+      "people_moved_out_2024": "134300",
+      "people_moved_in_2024": "140400",
+      "top_destinations_2024": "Florida, Ohio, Illinois"
+    },
+    {
+      "state": "Minnesota",
+      "abbr": "MN",
+      "in_state_mover_license": "Yes",
+      "mover_oversight": "Minnesota Department of Transportation",
+      "mover_oversight_url": "https://www.dot.state.mn.us/cvo/household-goods.html",
+      "car_registration_deadline": "60 days",
+      "car_registration_url": "https://dps.mn.gov/divisions/dvs/vehicle/vehicle-registration/vehicle-registration-new-mn-resident",
+      "driver_license_deadline": "60 days",
+      "driver_license_url": "https://www.revisor.mn.gov/statutes/cite/171.03",
+      "people_moved_out_2024": "111700",
+      "people_moved_in_2024": "105000",
+      "top_destinations_2024": "Wisconsin, Florida, North Dakota"
+    },
+    {
+      "state": "Mississippi",
+      "abbr": "MS",
+      "in_state_mover_license": "Yes",
+      "mover_oversight": "Mississippi Department of Transportation",
+      "mover_oversight_url": "https://mdot.ms.gov/portal/permit_motor_carrier",
+      "car_registration_deadline": "30 days",
+      "car_registration_url": "https://www.dor.ms.gov/motor-vehicle/motor-vehicle-frequently-asked-questions",
+      "driver_license_deadline": "60 days",
+      "driver_license_url": "https://www.driverservicebureau.dps.ms.gov/sites/default/files/2026-12/12.8.2026_MDPS%20drivers%20manual_0.pdf",
+      "people_moved_out_2024": "55300",
+      "people_moved_in_2024": "65400",
+      "top_destinations_2024": "Texas, Alabama, Tennessee"
+    },
+    {
+      "state": "Missouri",
+      "abbr": "MO",
+      "in_state_mover_license": "Yes",
+      "mover_oversight": "Missouri Department of Transportation",
+      "mover_oversight_url": "https://www.modot.org/HHGoods",
+      "car_registration_deadline": "30 days",
+      "car_registration_url": "https://dor.mo.gov/motor-vehicle/",
+      "driver_license_deadline": "",
+      "driver_license_url": "https://dor.mo.gov/motor-vehicle/",
+      "people_moved_out_2024": "132600",
+      "people_moved_in_2024": "140700",
+      "top_destinations_2024": "Kansas, Texas, Illinois"
+    },
+    {
+      "state": "Montana",
+      "abbr": "MT",
+      "in_state_mover_license": "No",
+      "mover_oversight": "No mover license; complaints go to the Department of Justice",
+      "mover_oversight_url": "https://dojmt.gov/consumer/",
+      "car_registration_deadline": "60 days",
+      "car_registration_url": "https://mvdmt.gov/vehicle-registration",
+      "driver_license_deadline": "",
+      "driver_license_url": "https://mvdmt.gov/",
+      "people_moved_out_2024": "35400",
+      "people_moved_in_2024": "36200",
+      "top_destinations_2024": "Washington, Arizona, Oregon"
+    },
+    {
+      "state": "Nebraska",
+      "abbr": "NE",
+      "in_state_mover_license": "Yes",
+      "mover_oversight": "Nebraska Public Service Commission",
+      "mover_oversight_url": "https://psc.nebraska.gov/for-consumers/transportation-department-consumer-information",
+      "car_registration_deadline": "30 days",
+      "car_registration_url": "https://dmv.nebraska.gov/node/526",
+      "driver_license_deadline": "30 days",
+      "driver_license_url": "https://dmv.nebraska.gov/dl/new-nebraska-resident-drivers-licensing",
+      "people_moved_out_2024": "48600",
+      "people_moved_in_2024": "49900",
+      "top_destinations_2024": "Texas, Iowa, Colorado"
+    },
+    {
+      "state": "Nevada",
+      "abbr": "NV",
+      "in_state_mover_license": "Yes",
+      "mover_oversight": "Nevada Transportation Authority",
+      "mover_oversight_url": "http://tsa1.nv.gov/ActiveCertificates.asp",
+      "car_registration_deadline": "30 days",
+      "car_registration_url": "https://dmv.nv.gov/newresident.htm",
+      "driver_license_deadline": "30 days",
+      "driver_license_url": "https://dmv.nv.gov/newresident.htm",
+      "people_moved_out_2024": "89500",
+      "people_moved_in_2024": "130800",
+      "top_destinations_2024": "California, Florida, Texas"
+    },
+    {
+      "state": "New Hampshire",
+      "abbr": "NH",
+      "in_state_mover_license": "Yes",
+      "mover_oversight": "New Hampshire Department of Safety",
+      "mover_oversight_url": "https://www.nh.gov/safety/divisions/administration/roadtoll/",
+      "car_registration_deadline": "60 days",
+      "car_registration_url": "https://dmv.nh.gov/vehicles-boats-or-titles/vehicle-registrations/new-resident-new-hampshire",
+      "driver_license_deadline": "60 days",
+      "driver_license_url": "https://dmv.nh.gov/vehicles-boats-or-titles/vehicle-registrations/new-resident-new-hampshire",
+      "people_moved_out_2024": "40600",
+      "people_moved_in_2024": "48700",
+      "top_destinations_2024": "Massachusetts, Maine, New York"
+    },
+    {
+      "state": "New Jersey",
+      "abbr": "NJ",
+      "in_state_mover_license": "Yes",
+      "mover_oversight": "New Jersey Division of Consumer Affairs",
+      "mover_oversight_url": "https://newjersey.mylicense.com/verification/",
+      "car_registration_deadline": "60 days",
+      "car_registration_url": "https://www.nj.gov/mvc/drivertopics/movetonj.htm",
+      "driver_license_deadline": "60 days",
+      "driver_license_url": "https://www.nj.gov/mvc/drivertopics/movetonj.htm",
+      "people_moved_out_2024": "214800",
+      "people_moved_in_2024": "150800",
+      "top_destinations_2024": "Pennsylvania, New York, Florida"
+    },
+    {
+      "state": "New Mexico",
+      "abbr": "NM",
+      "in_state_mover_license": "Yes",
+      "mover_oversight": "New Mexico Department of Transportation",
+      "mover_oversight_url": "https://www.dot.nm.gov/trb/household-goods-moving/",
+      "car_registration_deadline": "30 days",
+      "car_registration_url": "https://www.mvd.newmexico.gov/register-your-vehicle",
+      "driver_license_deadline": "",
+      "driver_license_url": "https://www.mvd.newmexico.gov/",
+      "people_moved_out_2024": "61100",
+      "people_moved_in_2024": "54200",
+      "top_destinations_2024": "Texas, Arizona, Colorado"
+    },
+    {
+      "state": "New York",
+      "abbr": "NY",
+      "in_state_mover_license": "Yes",
+      "mover_oversight": "New York State Department of Transportation",
+      "mover_oversight_url": "https://carcert.dot.ny.gov/CarCert/",
+      "car_registration_deadline": "30 days",
+      "car_registration_url": "https://dmv.ny.gov/registration/register-out-state-vehicle",
+      "driver_license_deadline": "30 days",
+      "driver_license_url": "https://dmv.ny.gov/new-york-state-drivers-manual-practice-tests/chapter-1-driver-licenses",
+      "people_moved_out_2024": "415400",
+      "people_moved_in_2024": "285300",
+      "top_destinations_2024": "New Jersey, Florida, Pennsylvania"
+    },
+    {
+      "state": "North Carolina",
+      "abbr": "NC",
+      "in_state_mover_license": "Yes",
+      "mover_oversight": "North Carolina Utilities Commission",
+      "mover_oversight_url": "https://www.ncuc.gov/Industries/documents/carriers.pdf",
+      "car_registration_deadline": "60 days",
+      "car_registration_url": "https://www.ncdot.gov/dmv/help/moving/Pages/new-residents.aspx",
+      "driver_license_deadline": "60 days",
+      "driver_license_url": "https://www.ncdot.gov/dmv/help/moving/Pages/new-residents.aspx",
+      "people_moved_out_2024": "241200",
+      "people_moved_in_2024": "299800",
+      "top_destinations_2024": "South Carolina, Florida, Virginia"
+    },
+    {
+      "state": "North Dakota",
+      "abbr": "ND",
+      "in_state_mover_license": "Yes",
+      "mover_oversight": "North Dakota Department of Transportation",
+      "mover_oversight_url": "https://www.dot.nd.gov/",
+      "car_registration_deadline": "",
+      "car_registration_url": "https://www.statepatrol.nd.gov/node/134",
+      "driver_license_deadline": "60 days",
+      "driver_license_url": "https://www.dot.nd.gov/sites/www/files/documents/Drivers%20-%20documents/noncommercial-manual.pdf",
+      "people_moved_out_2024": "21100",
+      "people_moved_in_2024": "27300",
+      "top_destinations_2024": "Minnesota, South Dakota, Texas"
+    },
+    {
+      "state": "Ohio",
+      "abbr": "OH",
+      "in_state_mover_license": "Yes",
+      "mover_oversight": "Public Utilities Commission of Ohio",
+      "mover_oversight_url": "https://codes.ohio.gov/ohio-revised-code/chapter-4921",
+      "car_registration_deadline": "30 days",
+      "car_registration_url": "https://bmv.ohio.gov/new-to-ohio.aspx",
+      "driver_license_deadline": "30 days",
+      "driver_license_url": "https://bmv.ohio.gov/new-to-ohio.aspx",
+      "people_moved_out_2024": "177600",
+      "people_moved_in_2024": "197900",
+      "top_destinations_2024": "Florida, Kentucky, Michigan"
+    },
+    {
+      "state": "Oklahoma",
+      "abbr": "OK",
+      "in_state_mover_license": "Yes",
+      "mover_oversight": "Oklahoma Corporation Commission",
+      "mover_oversight_url": "https://oklahoma.gov/occ/divisions/transportation/household-goods-movers.html",
+      "car_registration_deadline": "30 days",
+      "car_registration_url": "https://oklahoma.gov/service/all-services/auto-vehicle/title-transfers.html",
+      "driver_license_deadline": "",
+      "driver_license_url": "https://oklahoma.gov/service.html",
+      "people_moved_out_2024": "73600",
+      "people_moved_in_2024": "107500",
+      "top_destinations_2024": "Texas, Kansas, Colorado"
+    },
+    {
+      "state": "Oregon",
+      "abbr": "OR",
+      "in_state_mover_license": "Yes",
+      "mover_oversight": "Oregon Department of Transportation",
+      "mover_oversight_url": "https://www.oregon.gov/odot/mct/pages/household-goods-authorized-movers-list.aspx",
+      "car_registration_deadline": "30 days",
+      "car_registration_url": "https://www.oregon.gov/odot/dmv/pages/vehicle/titlereg.aspx",
+      "driver_license_deadline": "30 days",
+      "driver_license_url": "https://www.oregon.gov/odot/DMV/Pages/New2or/moving.aspx",
+      "people_moved_out_2024": "113000",
+      "people_moved_in_2024": "118500",
+      "top_destinations_2024": "Washington, California, Texas"
+    },
+    {
+      "state": "Pennsylvania",
+      "abbr": "PA",
+      "in_state_mover_license": "Yes",
+      "mover_oversight": "Pennsylvania Public Utility Commission",
+      "mover_oversight_url": "https://www.puc.pa.gov/search/utility-authority-search/",
+      "car_registration_deadline": "20 days",
+      "car_registration_url": "https://www.dmv.pa.gov/",
+      "driver_license_deadline": "60 days",
+      "driver_license_url": "https://www.pa.gov/agencies/dmv/driver-services/pennsylvania-drivers-manual/online-drivers-manual/applying-for-a-learners-permit",
+      "people_moved_out_2024": "251700",
+      "people_moved_in_2024": "234600",
+      "top_destinations_2024": "Florida, New Jersey, New York"
+    },
+    {
+      "state": "Rhode Island",
+      "abbr": "RI",
+      "in_state_mover_license": "Yes",
+      "mover_oversight": "Division of Public Utilities and Carriers",
+      "mover_oversight_url": "https://ripuc.ri.gov/utility-information/motor-carriers/moving-information",
+      "car_registration_deadline": "30 days",
+      "car_registration_url": "https://dmv.ri.gov/registrations-plates-titles/registration/moving-ri-out-state",
+      "driver_license_deadline": "",
+      "driver_license_url": "https://dmv.ri.gov/",
+      "people_moved_out_2024": "32700",
+      "people_moved_in_2024": "36200",
+      "top_destinations_2024": "Massachusetts, Florida, Connecticut"
+    },
+    {
+      "state": "South Carolina",
+      "abbr": "SC",
+      "in_state_mover_license": "Yes",
+      "mover_oversight": "South Carolina Office of Regulatory Staff",
+      "mover_oversight_url": "https://ors.sc.gov/consumers/transportation/ors-regulated-motor-carriers-south-carolina/class-e",
+      "car_registration_deadline": "45 days",
+      "car_registration_url": "https://dmv.sc.gov/vehicle-owners/moving-to-sc",
+      "driver_license_deadline": "45 days",
+      "driver_license_url": "https://dmv.sc.gov/driver-services/moving-to-sc",
+      "people_moved_out_2024": "134700",
+      "people_moved_in_2024": "189300",
+      "top_destinations_2024": "North Carolina, Georgia, Virginia"
+    },
+    {
+      "state": "South Dakota",
+      "abbr": "SD",
+      "in_state_mover_license": "No",
+      "mover_oversight": "No mover license; complaints go to the Attorney General",
+      "mover_oversight_url": "https://consumer.sd.gov/complaintform.aspx",
+      "car_registration_deadline": "",
+      "car_registration_url": "https://dor.sd.gov/individuals/motor-vehicle/",
+      "driver_license_deadline": "",
+      "driver_license_url": "https://www.sd.gov/dps",
+      "people_moved_out_2024": "30700",
+      "people_moved_in_2024": "23400",
+      "top_destinations_2024": "Nebraska, Minnesota, Texas"
+    },
+    {
+      "state": "Tennessee",
+      "abbr": "TN",
+      "in_state_mover_license": "Registration",
+      "mover_oversight": "Tennessee Department of Revenue",
+      "mover_oversight_url": "https://www.tn.gov/revenue/motor-carrier/intrastate-authority.html",
+      "car_registration_deadline": "30 days",
+      "car_registration_url": "https://revenue.support.tn.gov/hc/en-us/articles/360060097552-VR-6-New-Residents-Should-Register-Within-30-Days",
+      "driver_license_deadline": "30 days",
+      "driver_license_url": "https://www.tn.gov/safety/driver-services/classd/dlnew.html",
+      "people_moved_out_2024": "156400",
+      "people_moved_in_2024": "192200",
+      "top_destinations_2024": "Florida, Kentucky, Alabama"
+    },
+    {
+      "state": "Texas",
+      "abbr": "TX",
+      "in_state_mover_license": "Yes",
+      "mover_oversight": "Texas Department of Motor Vehicles",
+      "mover_oversight_url": "https://apps.txdmv.gov/apps/mccs/motorcarrier/",
+      "car_registration_deadline": "30 days",
+      "car_registration_url": "https://www.txdmv.gov/motorists/new-to-texas",
+      "driver_license_deadline": "90 days",
+      "driver_license_url": "https://www.txdmv.gov/motorists/new-to-texas",
+      "people_moved_out_2024": "483500",
+      "people_moved_in_2024": "556200",
+      "top_destinations_2024": "California, Florida, Oklahoma"
+    },
+    {
+      "state": "Utah",
+      "abbr": "UT",
+      "in_state_mover_license": "No",
+      "mover_oversight": "No mover license; complaints go to the Division of Consumer Protection",
+      "mover_oversight_url": "https://consumerprotection.utah.gov/",
+      "car_registration_deadline": "60 days",
+      "car_registration_url": "https://dmv.utah.gov/register/registering-your-vehicle/",
+      "driver_license_deadline": "",
+      "driver_license_url": "https://dld.utah.gov/",
+      "people_moved_out_2024": "86000",
+      "people_moved_in_2024": "95200",
+      "top_destinations_2024": "Texas, California, Arizona"
+    },
+    {
+      "state": "Vermont",
+      "abbr": "VT",
+      "in_state_mover_license": "No",
+      "mover_oversight": "No mover license; complaints go to the Attorney General",
+      "mover_oversight_url": "https://ago.vermont.gov/consumer-assistance-program-complaint-form",
+      "car_registration_deadline": "60 days",
+      "car_registration_url": "https://dmv.vermont.gov/registrations/new/moving-to-vermont",
+      "driver_license_deadline": "",
+      "driver_license_url": "https://dmv.vermont.gov/",
+      "people_moved_out_2024": "15400",
+      "people_moved_in_2024": "24500",
+      "top_destinations_2024": "New York, Massachusetts, New Hampshire"
+    },
+    {
+      "state": "Virginia",
+      "abbr": "VA",
+      "in_state_mover_license": "Yes",
+      "mover_oversight": "Virginia Department of Motor Vehicles",
+      "mover_oversight_url": "https://transactions.dmv.virginia.gov/apps/mcs/default.aspx",
+      "car_registration_deadline": "30 days",
+      "car_registration_url": "https://www.dmv.virginia.gov/",
+      "driver_license_deadline": "60 days",
+      "driver_license_url": "https://www.dmv.virginia.gov/moving/new-virginia",
+      "people_moved_out_2024": "263900",
+      "people_moved_in_2024": "265500",
+      "top_destinations_2024": "Florida, North Carolina, Maryland"
+    },
+    {
+      "state": "Washington",
+      "abbr": "WA",
+      "in_state_mover_license": "Yes",
+      "mover_oversight": "Utilities and Transportation Commission",
+      "mover_oversight_url": "https://www.utc.wa.gov/companies",
+      "car_registration_deadline": "30 days",
+      "car_registration_url": "https://dol.wa.gov/",
+      "driver_license_deadline": "30 days",
+      "driver_license_url": "https://dol.wa.gov/moving-washington/get-driver-license",
+      "people_moved_out_2024": "204400",
+      "people_moved_in_2024": "222100",
+      "top_destinations_2024": "California, Oregon, Idaho"
+    },
+    {
+      "state": "West Virginia",
+      "abbr": "WV",
+      "in_state_mover_license": "No",
+      "mover_oversight": "No mover license since 2017; complaints go to the Attorney General",
+      "mover_oversight_url": "https://ago.wv.gov/consumer-protection/file-complaint-consumer-protection-division",
+      "car_registration_deadline": "30 days",
+      "car_registration_url": "https://dmv.wv.gov/moving-wv",
+      "driver_license_deadline": "30 days",
+      "driver_license_url": "https://dmv.wv.gov/out-state-transfers-new-residents",
+      "people_moved_out_2024": "36800",
+      "people_moved_in_2024": "43900",
+      "top_destinations_2024": "Ohio, Virginia, Pennsylvania"
+    },
+    {
+      "state": "Wisconsin",
+      "abbr": "WI",
+      "in_state_mover_license": "Registration",
+      "mover_oversight": "Wisconsin Department of Transportation",
+      "mover_oversight_url": "https://wisconsindot.gov/Pages/dmv/com-drv-vehs/mtr-car-trkr/mc-authority.aspx",
+      "car_registration_deadline": "Right away",
+      "car_registration_url": "https://wisconsindot.gov/pages/dmv/vehicles/title-plates/new-res-default.aspx",
+      "driver_license_deadline": "60 days",
+      "driver_license_url": "https://wisconsindot.gov/Pages/dmv/license-drvs/how-to-apply/ooslicense.aspx",
+      "people_moved_out_2024": "107100",
+      "people_moved_in_2024": "116400",
+      "top_destinations_2024": "Minnesota, Illinois, Florida"
+    },
+    {
+      "state": "Wyoming",
+      "abbr": "WY",
+      "in_state_mover_license": "Registration",
+      "mover_oversight": "Wyoming Department of Transportation",
+      "mover_oversight_url": "https://www.dot.state.wy.us/home/trucking_commercial_vehicles/operating_authority.html",
+      "car_registration_deadline": "30 days",
+      "car_registration_url": "https://tetoncountywy.gov/317/Transferring-Your-Out-of-State-Vehicle-t",
+      "driver_license_deadline": "",
+      "driver_license_url": "https://www.dot.state.wy.us/driverservices",
+      "people_moved_out_2024": "20200",
+      "people_moved_in_2024": "25500",
+      "top_destinations_2024": "Florida, North Carolina, Colorado"
+    }
+  ],
+  "us_cities_truck_parking": [
+    {
+      "city": "Chicago, IL",
+      "reserve_curb_for_moving_truck": "Yes, enforceable signs through CDOT for licensed movers; free courtesy signs from ward offices",
+      "fee": "$25",
+      "lead_time": "Ask your mover to apply; post ward signs at least 48 hours ahead",
+      "official_source": "https://www.ward32.org/services"
+    },
+    {
+      "city": "Evanston, IL",
+      "reserve_curb_for_moving_truck": "Yes, Moving Vehicle permit, optional",
+      "fee": "$120 per location",
+      "lead_time": "10 business days",
+      "official_source": "https://www.cityofevanston.org/residents/permits-licenses/moving-vehicle-and-storage-container-permit"
+    },
+    {
+      "city": "Oak Park, IL",
+      "reserve_curb_for_moving_truck": "Yes, Right of Way Obstruction Permit on permit-only or metered streets",
+      "fee": "Ask Village Hall",
+      "lead_time": "1 week",
+      "official_source": "https://www.oak-park.us/Services-Parking/Parking-Mobility-Services/Parking-Guidelines-Restrictions/Parking-a-Movers-Truck"
+    },
+    {
+      "city": "Madison, WI",
+      "reserve_curb_for_moving_truck": "Yes, No Parking signs for moving on metered and unmetered streets",
+      "fee": "Ask the city",
+      "lead_time": "Ask the city",
+      "official_source": "https://www.cityofmadison.com/council/documents/onboarding/parking--faqa.pdf"
+    },
+    {
+      "city": "New York, NY",
+      "reserve_curb_for_moving_truck": "No general permit to reserve a curb for a household move; trucks follow commercial loading rules",
+      "fee": "None",
+      "lead_time": "None",
+      "official_source": "https://a856-cityrecord.nyc.gov/RequestDetail/20131028101"
+    },
+    {
+      "city": "Boston, MA",
+      "reserve_curb_for_moving_truck": "Yes, one-day permit for 2 spaces, 7 a.m. to 5 p.m.; not required by law",
+      "fee": "$69 without meters, $109 with meters",
+      "lead_time": "15 days online, 3 days in person",
+      "official_source": "https://www.boston.gov/moving"
+    },
+    {
+      "city": "Somerville, MA",
+      "reserve_curb_for_moving_truck": "Yes, moving van permit for up to 3 days",
+      "fee": "From $40-50 (city pages differ), signs $5 each, meters extra",
+      "lead_time": "5 business days by mail, same day in person; signs 2 days ahead",
+      "official_source": "https://www.somervillema.gov/moving"
+    },
+    {
+      "city": "Philadelphia, PA",
+      "reserve_curb_for_moving_truck": "Yes, Temporary No Parking permit",
+      "fee": "$50 in Center City and University City, $25 elsewhere, per 40 feet per day",
+      "lead_time": "4 business days",
+      "official_source": "https://www.phila.gov/services/cars-parking-transportation/apply-for-a-parking-permit/apply-for-a-temporary-no-parking-permit/"
+    },
+    {
+      "city": "Pittsburgh, PA",
+      "reserve_curb_for_moving_truck": "Yes, moving permit, one for each address, valid 2 days",
+      "fee": "$50 per truck",
+      "lead_time": "About 1 week of review; sign up 48 hours ahead",
+      "official_source": "https://www.pittsburghpa.gov/files/assets/city/v/3/domi/documents/row-applicant-guide/moving-permit-information-sheet_2026.pdf"
+    },
+    {
+      "city": "Washington, DC",
+      "reserve_curb_for_moving_truck": "Yes, a public space permit is required, in alleys too",
+      "fee": "Shown when you apply",
+      "lead_time": "Signs up 72 hours ahead, 24 hours at meters",
+      "official_source": "https://ddot.dc.gov/sites/default/files/dc/sites/ddot/publication/attachments/movingtrucks.pdf"
+    },
+    {
+      "city": "Alexandria, VA",
+      "reserve_curb_for_moving_truck": "Yes, temporary reserved parking, up to 5 spaces",
+      "fee": "Ask the city",
+      "lead_time": "3 full business days",
+      "official_source": "https://www.alexandriava.gov/permits/how-to-obtain-temporary-reserved-parking"
+    },
+    {
+      "city": "Richmond, VA",
+      "reserve_curb_for_moving_truck": "Yes, moving permit with tow signs",
+      "fee": "Ask the city",
+      "lead_time": "3 business days; signs up 48 hours ahead, 24 at meters",
+      "official_source": "https://www.rva.gov/public-works/parking-enterprise"
+    },
+    {
+      "city": "Los Angeles, CA",
+      "reserve_curb_for_moving_truck": "Yes, Temporary Tow Away signs, posted by the city",
+      "fee": "Ask LADOT",
+      "lead_time": "10 business days",
+      "official_source": "https://myla311.lacity.gov/s/faq/Temporary-Tow-Away-Signs"
+    },
+    {
+      "city": "San Francisco, CA",
+      "reserve_curb_for_moving_truck": "Yes, temporary tow-away signs from SFMTA",
+      "fee": "$355 for 1-4 signs until June 30, 2027; meters $21 per day",
+      "lead_time": "5 business days; signs up 72 hours ahead, 24 at meters",
+      "official_source": "https://www.sfmta.com/services/streets-sidewalks/temporary-signage"
+    },
+    {
+      "city": "Seattle, WA",
+      "reserve_curb_for_moving_truck": "Yes, Temporary No Parking Zone, plus a Restricted Area permit for the truck",
+      "fee": "Varies by area",
+      "lead_time": "At least 24 hours; post signs earlier",
+      "official_source": "https://www.seattle.gov/transportation/permits-and-services/permits/tnp"
+    },
+    {
+      "city": "Portland, OR",
+      "reserve_curb_for_moving_truck": "Yes, Temporary Street Use permit",
+      "fee": "See the city's fee page",
+      "lead_time": "5-10 business days",
+      "official_source": "https://www.portland.gov/transportation/permitting/apply-permit-reserve-street-parking"
+    }
+  ],
+  "us_benchmarks_from_other_sources": [
+    {
+      "measure": "Median interstate price paid, studio",
+      "value": 3456,
+      "unit": "USD",
+      "sample_size": 65,
+      "source": "Haulest Moving Index 2026, data as of 29 Dec 2026",
+      "url": "https://haulest.com/data/moving-index-2026",
+      "license": "CC BY 4.0"
+    },
+    {
+      "measure": "Median interstate price paid, 1 bedroom",
+      "value": 2900,
+      "unit": "USD",
+      "sample_size": 309,
+      "source": "Haulest Moving Index 2026, data as of 29 Dec 2026",
+      "url": "https://haulest.com/data/moving-index-2026",
+      "license": "CC BY 4.0"
+    },
+    {
+      "measure": "Median interstate price paid, 2 bedroom",
+      "value": 4150,
+      "unit": "USD",
+      "sample_size": 1370,
+      "source": "Haulest Moving Index 2026, data as of 29 Dec 2026",
+      "url": "https://haulest.com/data/moving-index-2026",
+      "license": "CC BY 4.0"
+    },
+    {
+      "measure": "Median interstate price paid, 3 bedroom",
+      "value": 5488,
+      "unit": "USD",
+      "sample_size": 702,
+      "source": "Haulest Moving Index 2026, data as of 29 Dec 2026",
+      "url": "https://haulest.com/data/moving-index-2026",
+      "license": "CC BY 4.0"
+    },
+    {
+      "measure": "Median interstate price paid, 4 bedroom",
+      "value": 6580,
+      "unit": "USD",
+      "sample_size": 311,
+      "source": "Haulest Moving Index 2026, data as of 29 Dec 2026",
+      "url": "https://haulest.com/data/moving-index-2026",
+      "license": "CC BY 4.0"
+    },
+    {
+      "measure": "Median same-state price paid, studio",
+      "value": 1400,
+      "unit": "USD",
+      "sample_size": 19,
+      "source": "Haulest Moving Index 2026, data as of 29 Dec 2026",
+      "url": "https://haulest.com/data/moving-index-2026",
+      "license": "CC BY 4.0"
+    },
+    {
+      "measure": "Median same-state price paid, 1 bedroom",
+      "value": 1000,
+      "unit": "USD",
+      "sample_size": 128,
+      "source": "Haulest Moving Index 2026, data as of 29 Dec 2026",
+      "url": "https://haulest.com/data/moving-index-2026",
+      "license": "CC BY 4.0"
+    },
+    {
+      "measure": "Median same-state price paid, 2 bedroom",
+      "value": 1958,
+      "unit": "USD",
+      "sample_size": 241,
+      "source": "Haulest Moving Index 2026, data as of 29 Dec 2026",
+      "url": "https://haulest.com/data/moving-index-2026",
+      "license": "CC BY 4.0"
+    },
+    {
+      "measure": "Median same-state price paid, 3 bedroom",
+      "value": 2200,
+      "unit": "USD",
+      "sample_size": 163,
+      "source": "Haulest Moving Index 2026, data as of 29 Dec 2026",
+      "url": "https://haulest.com/data/moving-index-2026",
+      "license": "CC BY 4.0"
+    },
+    {
+      "measure": "Median same-state price paid, 4 bedroom",
+      "value": 2500,
+      "unit": "USD",
+      "sample_size": 61,
+      "source": "Haulest Moving Index 2026, data as of 29 Dec 2026",
+      "url": "https://haulest.com/data/moving-index-2026",
+      "license": "CC BY 4.0"
+    },
+    {
+      "measure": "Median price paid, Illinois to Florida, all sizes",
+      "value": 5000,
+      "unit": "USD",
+      "sample_size": 25,
+      "source": "Haulest Moving Index 2026, data as of 29 Dec 2026",
+      "url": "https://haulest.com/data/moving-index-2026",
+      "license": "CC BY 4.0"
+    },
+    {
+      "measure": "Median price paid, Florida to Illinois, all sizes",
+      "value": 3955,
+      "unit": "USD",
+      "sample_size": 33,
+      "source": "Haulest Moving Index 2026, data as of 29 Dec 2026",
+      "url": "https://haulest.com/data/moving-index-2026",
+      "license": "CC BY 4.0"
+    },
+    {
+      "measure": "Reviews describing a bill above the quote",
+      "value": 4.8,
+      "unit": "percent",
+      "sample_size": 3698,
+      "source": "Haulest Moving Index 2026, data as of 29 Dec 2026",
+      "url": "https://haulest.com/data/moving-index-2026",
+      "license": "CC BY 4.0"
+    },
+    {
+      "measure": "Reviews mentioning damage",
+      "value": 21.1,
+      "unit": "percent",
+      "sample_size": 3698,
+      "source": "Haulest Moving Index 2026, data as of 29 Dec 2026",
+      "url": "https://haulest.com/data/moving-index-2026",
+      "license": "CC BY 4.0"
+    },
+    {
+      "measure": "Quotes requested 0-7 days before the move",
+      "value": 28,
+      "unit": "percent",
+      "sample_size": 16926,
+      "source": "MoveAdvisor.com moving trends, Jan-Dec 2026",
+      "url": "https://moveadvisor.com/moving-trends",
+      "license": "CC BY 4.0"
+    },
+    {
+      "measure": "Quotes requested 8-14 days before the move",
+      "value": 17,
+      "unit": "percent",
+      "sample_size": 16926,
+      "source": "MoveAdvisor.com moving trends, Jan-Dec 2026",
+      "url": "https://moveadvisor.com/moving-trends",
+      "license": "CC BY 4.0"
+    },
+    {
+      "measure": "Quotes requested 15-30 days before the move",
+      "value": 33,
+      "unit": "percent",
+      "sample_size": 16926,
+      "source": "MoveAdvisor.com moving trends, Jan-Dec 2026",
+      "url": "https://moveadvisor.com/moving-trends",
+      "license": "CC BY 4.0"
+    },
+    {
+      "measure": "Quotes requested 31-60 days before the move",
+      "value": 16,
+      "unit": "percent",
+      "sample_size": 16926,
+      "source": "MoveAdvisor.com moving trends, Jan-Dec 2026",
+      "url": "https://moveadvisor.com/moving-trends",
+      "license": "CC BY 4.0"
+    },
+    {
+      "measure": "Quotes requested 61-180 days before the move",
+      "value": 6.6,
+      "unit": "percent",
+      "sample_size": 16926,
+      "source": "MoveAdvisor.com moving trends, Jan-Dec 2026",
+      "url": "https://moveadvisor.com/moving-trends",
+      "license": "CC BY 4.0"
+    },
+    {
+      "measure": "Moves planned between the 28th and the 3rd",
+      "value": 32.7,
+      "unit": "percent",
+      "sample_size": 16926,
+      "source": "MoveAdvisor.com moving trends, Jan-Dec 2026",
+      "url": "https://moveadvisor.com/moving-trends",
+      "license": "CC BY 4.0"
+    }
+  ],
+  "illinois_migration_2024": [
+    {
+      "state": "Indiana",
+      "year": 2024,
+      "people_from_illinois": 25727,
+      "people_to_illinois": 14098,
+      "net_for_illinois": -11629,
+      "source": "US Census Bureau, compiled by USAFacts",
+      "url": "https://usafacts.org/answers/what-states-are-people-moving-to-and-from/state/illinois/"
+    },
+    {
+      "state": "Florida",
+      "year": 2024,
+      "people_from_illinois": 24410,
+      "people_to_illinois": 12751,
+      "net_for_illinois": -11659,
+      "source": "US Census Bureau, compiled by USAFacts",
+      "url": "https://usafacts.org/answers/what-states-are-people-moving-to-and-from/state/illinois/"
+    },
+    {
+      "state": "Wisconsin",
+      "year": 2024,
+      "people_from_illinois": 24045,
+      "people_to_illinois": 14131,
+      "net_for_illinois": -9914,
+      "source": "US Census Bureau, compiled by USAFacts",
+      "url": "https://usafacts.org/answers/what-states-are-people-moving-to-and-from/state/illinois/"
+    },
+    {
+      "state": "Texas",
+      "year": 2024,
+      "people_from_illinois": 23509,
+      "people_to_illinois": 18189,
+      "net_for_illinois": -5320,
+      "source": "US Census Bureau, compiled by USAFacts",
+      "url": "https://usafacts.org/answers/what-states-are-people-moving-to-and-from/state/illinois/"
+    },
+    {
+      "state": "California",
+      "year": 2024,
+      "people_from_illinois": 19953,
+      "people_to_illinois": 15128,
+      "net_for_illinois": -4825,
+      "source": "US Census Bureau, compiled by USAFacts",
+      "url": "https://usafacts.org/answers/what-states-are-people-moving-to-and-from/state/illinois/"
+    },
+    {
+      "state": "Missouri",
+      "year": 2024,
+      "people_from_illinois": 18362,
+      "people_to_illinois": 10892,
+      "net_for_illinois": -7470,
+      "source": "US Census Bureau, compiled by USAFacts",
+      "url": "https://usafacts.org/answers/what-states-are-people-moving-to-and-from/state/illinois/"
+    },
+    {
+      "state": "Michigan",
+      "year": 2024,
+      "people_from_illinois": 12464,
+      "people_to_illinois": 9418,
+      "net_for_illinois": -3046,
+      "source": "US Census Bureau, compiled by USAFacts",
+      "url": "https://usafacts.org/answers/what-states-are-people-moving-to-and-from/state/illinois/"
+    },
+    {
+      "state": "Tennessee",
+      "year": 2024,
+      "people_from_illinois": 10866,
+      "people_to_illinois": 3992,
+      "net_for_illinois": -6874,
+      "source": "US Census Bureau, compiled by USAFacts",
+      "url": "https://usafacts.org/answers/what-states-are-people-moving-to-and-from/state/illinois/"
+    },
+    {
+      "state": "Iowa",
+      "year": 2024,
+      "people_from_illinois": 10691,
+      "people_to_illinois": 6721,
+      "net_for_illinois": -3970,
+      "source": "US Census Bureau, compiled by USAFacts",
+      "url": "https://usafacts.org/answers/what-states-are-people-moving-to-and-from/state/illinois/"
+    },
+    {
+      "state": "Arizona",
+      "year": 2024,
+      "people_from_illinois": 9445,
+      "people_to_illinois": 6130,
+      "net_for_illinois": -3315,
+      "source": "US Census Bureau, compiled by USAFacts",
+      "url": "https://usafacts.org/answers/what-states-are-people-moving-to-and-from/state/illinois/"
+    },
+    {
+      "state": "Ohio",
+      "year": 2024,
+      "people_from_illinois": 9332,
+      "people_to_illinois": 7372,
+      "net_for_illinois": -1960,
+      "source": "US Census Bureau, compiled by USAFacts",
+      "url": "https://usafacts.org/answers/what-states-are-people-moving-to-and-from/state/illinois/"
+    },
+    {
+      "state": "New York",
+      "year": 2024,
+      "people_from_illinois": 7781,
+      "people_to_illinois": 11082,
+      "net_for_illinois": 3301,
+      "source": "US Census Bureau, compiled by USAFacts",
+      "url": "https://usafacts.org/answers/what-states-are-people-moving-to-and-from/state/illinois/"
+    }
+  ],
+  "quote_comparison_checklist": [
+    {
+      "topic": "Hourly rate",
+      "question": "For how many movers, and is the truck in it?",
+      "why": "A low rate for 2 movers can cost more than a fair rate for 3"
+    },
+    {
+      "topic": "Minimum hours",
+      "question": "How many hours do I pay for at least?",
+      "why": "A $100 rate with a 4-hour minimum is $400 before anything moves"
+    },
+    {
+      "topic": "Travel time",
+      "question": "How is the drive to me and back billed?",
+      "why": "It can be a flat fee, an hour or door to door"
+    },
+    {
+      "topic": "Stairs and long carry",
+      "question": "Is there a charge per floor or per foot?",
+      "why": "Often added at the end if you did not ask"
+    },
+    {
+      "topic": "Furniture assembly",
+      "question": "Is taking apart and putting together in the price?",
+      "why": "Some movers bill it or do not do it"
+    },
+    {
+      "topic": "Blankets and wrap",
+      "question": "What comes with the crew and what is billed?",
+      "why": "Ask for the materials price list"
+    },
+    {
+      "topic": "Who shows up",
+      "question": "Is it your own crew or another company?",
+      "why": "A broker sells the job on"
+    },
+    {
+      "topic": "Damage",
+      "question": "What do you pay if something breaks, and how do I claim?",
+      "why": "Released value is only 60 cents per pound on interstate moves"
+    },
+    {
+      "topic": "Payment",
+      "question": "How much is due before the move?",
+      "why": "FMCSA lists a large deposit as a warning sign"
+    },
+    {
+      "topic": "Changes",
+      "question": "What makes the final price different from the estimate?",
+      "why": "A good answer is specific: more items, more stairs, more hours"
+    }
+  ],
+  "suburb_truck_parking": [
+    {
+      "suburb": "Arlington Heights",
+      "rule": "Arlington Heights does not allow parking on Village streets from 2 a.m. to 5 a.m. A normal daytime move is not affected, but it matters if you rent a truck the night before, use a moving container or expect a very late finish.",
+      "details": [
+        "Overnight permission is requested online from the Village; the police information desk answers questions 24/7 at 847-368-5300",
+        "Each household is typically allowed up to three days of permission every 30 days",
+        "No overnight permission during snow events, and cars must come off the street once two inches have fallen",
+        "For downtown condos the loading area belongs to the building, so book it with the manager together with the elevator"
+      ],
+      "official_source": "https://www.vah.com/residents/parking.php",
+      "relix_page": "https://relixmoving.us/movers-arlington-heights-il"
+    },
+    {
+      "suburb": "Downers Grove",
+      "rule": "Overnight parking on Downers Grove village streets is prohibited between 2 a.m. and 6 a.m. Residents who need a night on the street have to get permission through an online request.",
+      "details": [
+        "Questions about overnight permission: 630-434-5600",
+        "During a declared snow emergency streets are closed to parking from 9 p.m. to 6 a.m.",
+        "Downtown apartments: ask the building where a truck can load, since curb parking there is time-limited"
+      ],
+      "official_source": "https://www.downers.us/parking",
+      "relix_page": "https://relixmoving.us/movers-downers-grove-il"
+    },
+    {
+      "suburb": "Elmhurst",
+      "rule": "If a vehicle has to stay on an Elmhurst street overnight, the police department has to know first. For a normal move the truck arrives in the morning and leaves the same day, so this mostly concerns rental trucks and containers.",
+      "details": [
+        "Overnight requests: online, or by phone at (630) 530-3050",
+        "On new-construction streets, ask the builder about equipment and deliveries planned for the same day",
+        "Older blocks have mature trees with low branches, so tell us if a tall truck has had trouble on your street"
+      ],
+      "official_source": "https://www.frontlinepss.com/elmhurst",
+      "relix_page": "https://relixmoving.us/movers-elmhurst-il"
+    },
+    {
+      "suburb": "Evanston",
+      "rule": "Much of Evanston has permit or time-limited street parking, and near downtown and campus the curb is almost always full. When the truck cannot park close, everything is carried farther, which adds time to an hourly move.",
+      "details": [
+        "Fee: $120 per location; metered areas can cost more",
+        "Apply at least 10 business days before the move",
+        "The City posts the No Parking zone at least 48 hours ahead, normally for 7 a.m. to 5 p.m.",
+        "If a car is parked in your reserved spot, call Parking Enforcement at (847) 448-4311 on weekdays or police non-emergency at (847) 866-5000 on weekends"
+      ],
+      "official_source": "https://www.cityofevanston.org/residents/permits-licenses/moving-vehicle-and-storage-container-permit",
+      "relix_page": "https://relixmoving.us/movers-evanston-il"
+    },
+    {
+      "suburb": "Glenview",
+      "rule": "From December 1 through March 31, Glenview prohibits parking on public streets between 2 a.m. and 6 a.m. so plows can work. Daytime moves are fine all year, and most Glenview homes have a driveway the truck can use.",
+      "details": [
+        "Winter move: do not leave a rental truck or container at the curb overnight",
+        "Clear the driveway and front walk before the crew arrives",
+        "For overnight permission under 30 days call the police department at (847) 729-5000"
+      ],
+      "official_source": "https://www.glenview.il.us/traffic-parking",
+      "relix_page": "https://relixmoving.us/movers-glenview-il"
+    },
+    {
+      "suburb": "Hinsdale",
+      "rule": "Hinsdale does not allow parking on Village streets between 2 a.m. and 6 a.m. That matters for a two-day pack-and-move in a larger home, so we plan where the truck stands before the first day.",
+      "details": [
+        "Residents can request overnight parking online or at 630-789-7070 for up to three consecutive nights",
+        "Requests must be in before 2 a.m.",
+        "No overnight parking is granted after three or more inches of snow"
+      ],
+      "official_source": "https://www.villageofhinsdale.org/residents/new_resident_information/parking_information.php",
+      "relix_page": "https://relixmoving.us/movers-hinsdale-il"
+    },
+    {
+      "suburb": "Naperville",
+      "rule": "Naperville prohibits parking on city streets between 2 a.m. and 5 a.m. Your mover is long gone by then, but a rental truck, a container or a relative helping with the move may not be.",
+      "details": [
+        "Ask for temporary overnight permission online or at (630) 420-6666; it is limited to three requests per vehicle per month",
+        "Downtown street parking has a two-hour limit from 6 a.m. to 6 p.m., Monday through Saturday, so downtown condos need a loading plan",
+        "Washington Street downtown is a tow zone on weekdays from 6 to 8:30 a.m. and 4 to 7 p.m."
+      ],
+      "official_source": "https://www.naperville.il.us/npdtraffic",
+      "relix_page": "https://relixmoving.us/movers-naperville-il"
+    },
+    {
+      "suburb": "Oak Park",
+      "rule": "Oak Park treats a moving truck like any other vehicle: on a street without restrictions it may park from 6 a.m. to 2:30 a.m. Overnight it needs a pass, and on permit-only or metered streets you have to reserve the space.",
+      "details": [
+        "Permit-only or metered street: apply for a Right of Way Obstruction Permit at least one week ahead at Village Hall, 123 Madison St. (708-358-5430)",
+        "That permit lets you hold the space with cones or barricades, which you rent and place yourself",
+        "Overnight pass: call 708-358-7275 about a week before the move",
+        "Never block a crosswalk or a hydrant; tell us about alley access, it often saves the permit"
+      ],
+      "official_source": "https://www.oak-park.us/Services-Parking/Parking-Mobility-Services/Parking-Guidelines-Restrictions/Parking-a-Movers-Truck",
+      "relix_page": "https://relixmoving.us/movers-oak-park-il"
+    },
+    {
+      "suburb": "Schaumburg",
+      "rule": "Parking on Schaumburg village streets is prohibited from 2:30 a.m. to 6 a.m. Daytime loading is fine, and in most subdivisions the truck fits in the driveway or at the curb in front of the house.",
+      "details": [
+        "To leave a vehicle overnight, ask the police department first: dial 311 inside Schaumburg or call (847) 882-3586",
+        "Have the address, vehicle make and color and the plate number ready",
+        "Permission can be suspended after two or more inches of snow",
+        "Apartment and townhome complexes set their own rules for fire lanes and guest spots, so ask the office where the truck should stand"
+      ],
+      "official_source": "https://villageofschaumburg.com/i-want-to/request/overnight-parking-request",
+      "relix_page": "https://relixmoving.us/movers-schaumburg-il"
+    },
+    {
+      "suburb": "Skokie",
+      "rule": "After two inches of snow Skokie switches to alternate-side parking from 8 a.m. to 6 p.m., for at least two days in a row. On a winter moving day this decides which side of the street the truck can stand on.",
+      "details": [
+        "Odd dates: park on the side with odd house numbers. Even dates: the even side",
+        "Check the Village website or the snow line, 847-675-SNOW (7669), on the morning of the move",
+        "A driveway or alley garage pad avoids the problem completely"
+      ],
+      "official_source": "https://www.skokie.org/1225/Alternate-side-Parking-Rules-Enforcement",
+      "relix_page": "https://relixmoving.us/movers-skokie-il"
+    },
+    {
+      "suburb": "Wheaton",
+      "rule": "Wheaton prohibits parking on every city street from 2 a.m. to 6 a.m. A daytime move is not affected, but a rental truck or a second car left at the curb overnight will be ticketed.",
+      "details": [
+        "Request overnight parking online before 1 a.m., or call the police department at 630-260-2161",
+        "No overnight parking is granted after two or more inches of snow"
+      ],
+      "official_source": "https://wheaton.il.us/398/Traffic-Control-Parking",
+      "relix_page": "https://relixmoving.us/movers-wheaton-il"
+    }
+  ],
+  "building_insurance_requirements": [
+    {
+      "item": "Certificate holder",
+      "usual_requirement": "The building or condo association, with its exact legal name and address"
+    },
+    {
+      "item": "Additional insured",
+      "usual_requirement": "The owner, the association and the management company, by exact name"
+    },
+    {
+      "item": "General liability",
+      "usual_requirement": "Often $1,000,000 per occurrence and $2,000,000 aggregate; some towers ask for more"
+    },
+    {
+      "item": "Auto liability",
+      "usual_requirement": "Coverage for the moving truck, often $1,000,000"
+    },
+    {
+      "item": "Workers' compensation",
+      "usual_requirement": "Statutory coverage for the crew"
+    },
+    {
+      "item": "Umbrella",
+      "usual_requirement": "Some luxury and commercial buildings require extra umbrella coverage"
+    },
+    {
+      "item": "Dates",
+      "usual_requirement": "The policy must be active on the move date"
+    }
+  ],
+  "safe_moving": [
+    {
+      "type": "Small home or fire safe",
+      "weight": "50 – 200 lb",
+      "needs": "Two movers, part of a regular move"
+    },
+    {
+      "type": "Mid-size gun safe",
+      "weight": "300 – 600 lb",
+      "needs": "Two to three movers, safe dolly, straps"
+    },
+    {
+      "type": "Large gun safe",
+      "weight": "600 – 1,000 lb",
+      "needs": "Extra crew, stair planning, floor protection"
+    },
+    {
+      "type": "Very large or basement safe",
+      "weight": "Over 1,000 lb or tight access",
+      "needs": "Site check; specialized equipment may be needed"
+    }
+  ]
+}
